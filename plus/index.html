@@ -1,0 +1,2660 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사장플러스 | 최대 50억 · 연 2~5% 정책자금 무료 진단</title>
+<meta name="description" content="아직도 15% 2금융권 쓰고 계신가요? 정책자금은 연 2~5%, 최대 50억. 내 이자가 얼마나 줄어드는지 30초 만에 확인하세요.">
+<meta name="theme-color" content="#2347F5">
+
+<!-- 카카오톡·문자 공유 미리보기 (주소가 바뀌면 og:url / og:image 도 같이 바꾸세요) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="사장플러스">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="아직도 연 15% 2금융권 쓰고 계세요? | 사장플러스">
+<meta property="og:description" content="정책자금 연 2~5%, 최대 50억. 내 이자 절감액 30초 확인.">
+<meta property="og:url" content="https://www.yoon-partners.co.kr/plus/">
+<meta property="og:image" content="https://www.yoon-partners.co.kr/plus/images/share-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="아직도 연 15% 2금융권 쓰고 계세요? | 사장플러스">
+<meta name="twitter:description" content="정책자금 연 2~5%, 최대 50억. 내 이자 절감액 30초 확인.">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+
+<script>
+/* ╔══════════════════════════════════════════════════════════╗
+   ║  설정 — 바꿀 값은 전부 여기에 있습니다                   ║
+   ╚══════════════════════════════════════════════════════════╝
+   BIZ 나 LEAD 에 빈칸이 있으면 신청이 접수되지 않도록 막아 두었습니다. */
+window.SP = {
+
+  /* 1) 사업자 정보 — 푸터·이용약관·개인정보처리방침에 한꺼번에 들어갑니다 */
+  BIZ: {
+    company:            '윤파트너스',   // 회사명
+    ceo:                '고윤석',   // 대표자
+    address:            '경기도 고양시 덕양구 삼송로 12, 6층 609-2호 (원흥동, 반도 유스퀘어)',   // 주소지
+    bizNo:              '577-69-00720',   // 사업자등록번호
+    email:              'yoonp.ceo@gmail.com',   // 이메일
+    privacyOfficer:     '고윤석',   // 개인정보 보호책임자 성명
+    privacyOfficerRole: '대표',   // 개인정보 보호책임자 직책
+    hosting:            'GitHub, Inc.',   // 이 페이지를 올린 호스팅 회사
+    effectiveDate:      '2026년 12월 16일'    // 약관·방침 시행일  예) 2026년 12월 20일
+  },
+
+  /* 2) 광고 픽셀 — 번호만 넣으면 켜집니다. 빈칸이면 아무것도 불러오지 않습니다 */
+  PIXEL: {
+    meta:          '',   // 메타(페이스북·인스타) 픽셀 ID   예) 123456789012345
+    ga4:           '',   // 구글 애널리틱스 4 측정 ID       예) G-XXXXXXXXXX
+    googleAds:     '',   // 구글애즈 태그 ID                예) AW-123456789
+    googleAdsLead: '',   // 구글애즈 신청완료 전환          예) AW-123456789/AbCdEfGh
+    kakao:         ''    // 카카오 픽셀 ID
+  },
+
+  /* 3) 신청 접수 */
+  LEAD: {
+    endpoint: 'https://script.google.com/macros/s/AKfycbyIxjvE_cX010lJAX2uJdLfVu4iAVDvp8eDQ0EMC6OqLPsbpc--VKa-jdLKBjm4wTQ7/exec',   // 구글 앱스크립트 웹앱 주소
+    route:    'sajangplus'   // 접수기 ROUTES 에 'sajangplus': '사장플러스' 가 있어야 합니다
+  }
+};
+
+/* ── 픽셀 불러오기 (고칠 필요 없음) ── */
+(function(P){
+  function load(src){
+    var s = document.createElement('script');
+    s.async = true; s.src = src; document.head.appendChild(s); return s;
+  }
+  if(P.meta){
+    var n = window.fbq = function(){ n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    window._fbq = n; n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    load('https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', P.meta); fbq('track', 'PageView');
+  }
+  if(P.ga4 || P.googleAds){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ dataLayer.push(arguments); };
+    load('https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(P.ga4 || P.googleAds));
+    gtag('js', new Date());
+    if(P.ga4) gtag('config', P.ga4);
+    if(P.googleAds) gtag('config', P.googleAds);
+  }
+  if(P.kakao){
+    load('https://t1.daumcdn.net/adfit/static/kp.js').onload = function(){
+      if(window.kakaoPixel) kakaoPixel(P.kakao).pageView();
+    };
+  }
+})(window.SP.PIXEL);
+</script>
+
+<style>
+/* ============================================================
+   사장플러스 — 정책자금 랜딩페이지
+
+   [Color]
+   로고 기준 : 파랑 #2347F5 / 주황 플러스 #FF8A65
+   red-500 #E8452C(2금융/손실) / green-500 #00A870(정책자금/이득)
+
+   [Type] 모든 글자 크기는 clamp() 유동 스케일입니다.
+   화면 폭에 따라 자동으로 커지고 작아지며, 미디어쿼리 없이
+   360px ~ 600px 구간을 매끄럽게 채웁니다.
+   ============================================================ */
+
+:root{
+  /* --- color --- */
+  --sky-50:#F6F8FF;
+  --sky-100:#E6ECFF;
+  --sky-200:#CBD7FF;
+  --sky-300:#9DB2FF;
+  --blue-600:#2347F5;
+  --blue-700:#1A36C9;
+  --blue-800:#14289A;
+  --navy-900:#0A2540;
+  --gray-700:#3F4E63;
+  --gray-500:#67768C;
+  --gray-300:#C8D2E0;
+  --gray-100:#EEF2F7;
+  --red-500:#E8452C;
+  --red-50:#FFF0ED;
+  --green-500:#00A870;
+  --green-50:#E9F9F3;
+  --white:#fff;
+  --plus:#FF8A65;      /* 로고의 주황 플러스 */
+
+  /* --- 유동 타입 스케일 (min / 유동 / max) --- */
+  --fs-2xs : clamp(13.5px, 3.6vw,  15px);     /* 미세 라벨 */
+  --fs-xs  : clamp(14.5px, 3.85vw, 16.5px);   /* 캡션·주석 */
+  --fs-sm  : clamp(14.5px, 3.9vw,  16.5px);   /* 보조 본문 */
+  --fs-base: clamp(16px,   4.25vw, 18px);     /* 기본 본문 */
+  --fs-md  : clamp(17.5px, 4.7vw,  20px);     /* 강조 본문·카드 제목 */
+  --fs-lg  : clamp(19.5px, 5.2vw,  22.5px);   /* 소제목 */
+  --fs-xl  : clamp(22px,   6vw,    26px);     /* 숫자 강조 */
+  --fs-2xl : clamp(27px,   7.4vw,  33px);     /* 섹션 제목 */
+  --fs-3xl : clamp(33px,   9vw,    41px);     /* 대형 숫자 */
+  --fs-4xl : clamp(37px,  10.3vw,  48px);     /* 히어로 제목 */
+
+  /* --- 유동 여백 --- */
+  --pad-x  : clamp(18px, 5vw, 26px);
+  --sec-y  : clamp(46px, 12vw, 66px);
+  --card-p : clamp(16px, 4.4vw, 22px);
+  --gap    : clamp(8px, 2.4vw, 12px);
+
+  --radius:16px;
+  --shadow-sm:0 2px 8px rgba(10,37,64,.06);
+  --shadow-md:0 6px 20px rgba(10,37,64,.09);
+  --shadow-lg:0 12px 32px rgba(10,37,64,.13);
+
+  --wrap:600px;
+  --bar-h:clamp(80px, 21vw, 94px); /* 하단 고정 CTA 높이 */
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;   /* 가로모드 전환 시 글자 튐 방지 */
+  text-size-adjust:100%;
+}
+
+body{
+  font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  background:#E1E7F8;
+  color:var(--navy-900);
+  font-size:var(--fs-base);
+  line-height:1.7;
+  letter-spacing:-.022em;
+  word-break:keep-all;          /* 한글 단어 단위 줄바꿈 */
+  overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* 데스크톱에서도 모바일 폭 컬럼 유지 (유입 95%가 앱 웹뷰) */
+.wrap{
+  max-width:var(--wrap);
+  margin:0 auto;
+  background:var(--white);
+  min-height:100vh;
+  box-shadow:0 0 60px rgba(10,37,64,.10);
+  overflow:hidden;
+  padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom));
+}
+
+img{max-width:100%;height:auto;display:block;}
+svg{flex:none;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;font-size:inherit;}
+a{text-decoration:none;color:inherit;}
+/* 입력창은 16px 아래로 내려가면 iOS가 화면을 확대해버립니다 → 하한 16px 고정 */
+input,select,textarea{
+  font-family:inherit;color:inherit;
+  font-size:clamp(16px, 4.25vw, 18px);
+}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";}
+
+/* ---------- 공통 섹션 ---------- */
+.sec{padding:var(--sec-y) var(--pad-x);}
+.sec--sky{background:var(--sky-100);}
+.sec--sky50{background:var(--sky-50);}
+.sec--navy{background:var(--navy-900);color:#fff;}
+
+.eyebrow{
+  display:inline-block;font-size:var(--fs-xs);font-weight:700;letter-spacing:.01em;
+  color:var(--blue-600);background:var(--sky-100);
+  padding:7px 14px;border-radius:999px;margin-bottom:14px;line-height:1.3;
+}
+.sec--sky .eyebrow{background:var(--white);}
+.sec--navy .eyebrow{background:rgba(255,255,255,.12);color:var(--sky-200);}
+
+h2.t{font-size:clamp(34.5px,10.3vw,48px);line-height:1.26;font-weight:800;letter-spacing:-.05em;margin-bottom:14px;word-break:keep-all;}
+h2.t em{font-style:normal;color:var(--blue-600);}
+h2.t .red{color:var(--red-500);}
+h2.t .hl{background:linear-gradient(transparent 58%,var(--sky-200) 58%);padding:0 2px;}
+.sec--navy h2.t em{color:var(--sky-300);}
+.lead{font-size:var(--fs-sm);color:var(--gray-500);line-height:1.7;}
+.sec--navy .lead{color:rgba(255,255,255,.72);}
+
+/* ---------- 상단 바 ---------- */
+.gnb{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:saturate(180%) blur(12px);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--gray-100);
+}
+.gnb-in{
+  max-width:var(--wrap);margin:0 auto;height:clamp(56px, 15vw, 64px);
+  display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad-x);
+}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:var(--fs-md);letter-spacing:-.045em;color:var(--navy-900);}
+.logo-mark{
+  width:clamp(28px,7.4vw,32px);height:clamp(28px,7.4vw,32px);border-radius:9px;
+  overflow:hidden;flex:none;
+}
+.logo-mark svg{width:100%;height:100%;display:block;}
+.gnb-tel{
+  display:flex;align-items:center;gap:6px;
+  font-size:var(--fs-xs);font-weight:700;color:var(--blue-600);
+  background:var(--sky-100);padding:9px 15px;border-radius:999px;white-space:nowrap;
+}
+.gnb-tel svg{width:1em;height:1em;}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(170deg,var(--sky-100) 0%,var(--sky-50) 62%,#fff 100%);
+  padding:clamp(34px,9vw,48px) var(--pad-x) clamp(40px,11vw,56px);
+}
+.hero::after{   /* 로고의 플러스를 배경 장식으로 */
+  content:'';position:absolute;right:-46px;top:-30px;
+  width:clamp(150px,42vw,220px);height:clamp(150px,42vw,220px);opacity:.5;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 14V86M14 50H86' stroke='%23CBD7FF' stroke-width='26' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.hero-badge{
+  position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:7px;
+  width:max-content;max-width:100%;margin:0 auto 20px;
+  background:var(--white);border:1px solid var(--sky-200);
+  color:var(--blue-700);font-size:clamp(15.5px,5vw,19px);font-weight:800;letter-spacing:-.045em;
+  padding:10px 14px;border-radius:999px;box-shadow:var(--shadow-sm);line-height:1.3;white-space:nowrap;
+}
+.dot{width:.5em;height:.5em;min-width:6px;min-height:6px;border-radius:50%;background:var(--green-500);animation:blink 1.6s infinite;flex:none;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+
+.hero h1{
+  position:relative;z-index:2;
+  font-size:clamp(33px,10.3vw,48px);line-height:1.26;font-weight:800;letter-spacing:-.05em;margin-bottom:18px;
+}
+.hero h1 .rate{color:var(--red-500);}
+.hero h1 .strike{position:relative;display:inline-block;}
+.hero h1 .strike::after{
+  content:'';position:absolute;left:-2%;right:-2%;top:52%;height:.09em;min-height:3px;
+  background:var(--red-500);border-radius:2px;
+  transform:scaleX(0);transform-origin:left;
+  animation:strike .5s .55s forwards cubic-bezier(.2,.7,.3,1);
+}
+@keyframes strike{to{transform:scaleX(1)}}
+
+.hero-sub{position:relative;z-index:2;font-size:clamp(16px,5vw,19px);color:var(--gray-700);margin-bottom:24px;line-height:1.55;letter-spacing:-.03em;white-space:nowrap;}
+.hero-sub b{color:var(--blue-700);font-weight:700;}
+
+.hero-cta{position:relative;z-index:2;display:flex;flex-direction:column;gap:10px;}
+
+/* 버튼 — 터치 타깃 최소 56px 이상 유지 */
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:clamp(56px, 14.5vw, 64px);padding:10px 16px;
+  border-radius:14px;font-size:var(--fs-md);font-weight:700;letter-spacing:-.035em;
+  transition:transform .12s ease,box-shadow .12s ease;width:100%;line-height:1.35;text-align:center;
+}
+.btn:active{transform:scale(.985);}
+.btn-primary{background:var(--blue-600);color:#fff;box-shadow:0 6px 18px rgba(35,71,245,.32);}
+.btn-ghost{background:var(--white);color:var(--blue-700);border:1.5px solid var(--sky-200);box-shadow:var(--shadow-sm);}
+.btn-dark{background:var(--navy-900);color:#fff;}
+.btn svg{width:1em;height:1em;}
+.btn-arrow{font-size:.9em;opacity:.75;}
+
+.scroll-hint{
+  text-align:center;margin-top:28px;font-size:var(--fs-xs);color:var(--gray-500);
+  position:relative;z-index:2;
+}
+.scroll-hint span{display:block;font-size:1.35em;animation:bob 1.7s ease-in-out infinite;color:var(--sky-300);}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+/* ---------- 조건 3카드 (히어로 내부) ---------- */
+.cond{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);}
+.hero .notice-strip{position:relative;z-index:2;margin-bottom:24px;}
+.cond-card{
+  background:var(--white);border-radius:14px;
+  padding:clamp(16px,4.4vw,20px) clamp(4px,1.6vw,10px);text-align:center;
+  box-shadow:var(--shadow-sm);border:1px solid rgba(203,215,255,.7);min-width:0;
+}
+.cond-ico{
+  margin:0 auto 10px;display:grid;place-items:center;line-height:1;
+}
+.cond-ico svg{width:clamp(34px,9vw,42px);height:clamp(34px,9vw,42px);stroke:var(--blue-600);}
+.cond-ico .emo{
+  font-size:clamp(34px,9.2vw,42px);line-height:1;
+  font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;
+}
+.cond-card .k{font-size:var(--fs-sm);color:var(--gray-700);font-weight:700;margin-bottom:4px;line-height:1.25;letter-spacing:-.04em;}
+.cond-card .v{font-size:var(--fs-md);font-weight:800;letter-spacing:-.055em;color:var(--navy-900);line-height:1.25;white-space:nowrap;}
+.cond-card .v small{font-size:.8em;}
+
+.notice-strip{
+  margin-top:14px;display:flex;gap:10px;align-items:flex-start;
+  background:var(--red-50);border:1px solid #FFD9D2;border-radius:12px;
+  padding:clamp(13px,3.6vw,16px) clamp(14px,3.8vw,18px);
+}
+.notice-strip svg{width:1.15em;height:1.15em;flex:none;margin-top:.2em;stroke:var(--red-500);}
+.notice-strip{animation:noticePulse 1.4s ease-in-out infinite;}
+.notice-strip p{font-size:var(--fs-sm);line-height:1.5;color:#B2321F;font-weight:800;letter-spacing:-.045em;word-break:keep-all;}
+.notice-strip p b{font-weight:900;}
+.notice-strip .blink{
+  color:var(--red-500);font-weight:900;
+  animation:blinkRed .85s steps(1,end) infinite;
+}
+@keyframes blinkRed{0%,49%{opacity:1}50%,100%{opacity:.25}}
+@keyframes noticePulse{
+  0%,100%{border-color:#FFD9D2;box-shadow:0 0 0 0 rgba(232,69,44,0)}
+  50%{border-color:var(--red-500);box-shadow:0 0 0 4px rgba(232,69,44,.10)}
+}
+
+/* ============ 계산기 ============ */
+.calc{background:var(--white);border-radius:20px;box-shadow:var(--shadow-lg);overflow:hidden;}
+.calc-head{padding:clamp(18px,5vw,24px) var(--card-p) 0;}
+
+.calc-amt{text-align:center;padding:6px 0 18px;}
+.calc-amt .lbl{font-size:var(--fs-sm);color:var(--gray-500);font-weight:600;margin-bottom:6px;}
+.calc-amt .big{font-size:var(--fs-3xl);font-weight:800;letter-spacing:-.05em;color:var(--blue-700);line-height:1.15;}
+
+/* 슬라이더 */
+.slider-wrap{padding:0 var(--card-p) 14px;}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;width:100%;height:46px;background:transparent;
+  touch-action:pan-y;   /* 세로 스크롤은 그대로, 가로 드래그만 슬라이더가 가져갑니다 */
+}
+input[type=range]::-webkit-slider-runnable-track{
+  height:9px;border-radius:99px;
+  background:linear-gradient(to right,var(--blue-600) var(--p,50%),var(--sky-200) var(--p,50%));
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:30px;height:30px;border-radius:50%;
+  background:#fff;border:3px solid var(--blue-600);margin-top:-10.5px;
+  box-shadow:0 3px 10px rgba(35,71,245,.35);
+}
+input[type=range]::-moz-range-track{height:9px;border-radius:99px;background:var(--sky-200);}
+input[type=range]::-moz-range-progress{height:9px;border-radius:99px;background:var(--blue-600);}
+input[type=range]::-moz-range-thumb{
+  width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--blue-600);
+  box-shadow:0 3px 10px rgba(35,71,245,.35);
+}
+.range-minmax{display:flex;justify-content:space-between;font-size:var(--fs-2xs);color:var(--gray-300);font-weight:600;margin-top:-4px;}
+
+.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);padding:0 var(--card-p) 22px;}
+.preset{
+  min-height:clamp(42px,11vw,48px);border-radius:10px;
+  background:var(--sky-50);border:1px solid var(--sky-200);
+  font-size:var(--fs-sm);font-weight:700;color:var(--blue-700);transition:.15s;
+}
+.preset.on{background:var(--blue-600);border-color:var(--blue-600);color:#fff;}
+
+/* 결과 바 */
+.calc-body{background:var(--sky-50);padding:clamp(18px,5vw,24px) var(--card-p);border-top:1px solid var(--gray-100);}
+.calc-mode-note{font-size:var(--fs-xs);color:var(--gray-500);text-align:center;margin-bottom:18px;font-weight:600;}
+
+.bar-row{margin-bottom:18px;}
+.bar-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;}
+.bar-name{font-size:var(--fs-md);font-weight:800;display:flex;align-items:center;gap:7px;min-width:0;white-space:nowrap;letter-spacing:-.04em;}
+.bar-name .tag{font-size:var(--fs-xs);font-weight:800;padding:4px 9px;border-radius:7px;white-space:nowrap;letter-spacing:-.04em;}
+.tag-red{background:var(--red-50);color:var(--red-500);}
+.tag-green{background:var(--green-50);color:var(--green-500);}
+.bar-val{font-size:var(--fs-xl);font-weight:800;letter-spacing:-.045em;white-space:nowrap;}
+.bar-val.red{color:var(--red-500);}
+.bar-val.green{color:var(--green-500);}
+.bar-track{height:clamp(16px,4.4vw,20px);background:var(--gray-100);border-radius:99px;overflow:hidden;}
+.bar-fill{height:100%;border-radius:99px;transition:width .55s cubic-bezier(.3,.8,.3,1);}
+.bar-fill.red{background:linear-gradient(90deg,#F2705B,var(--red-500));}
+.bar-fill.green{background:linear-gradient(90deg,#3CCB9B,var(--green-500));}
+
+/* 절감액 하이라이트 */
+.save-box{
+  background:linear-gradient(135deg,var(--navy-900),#123A63);
+  border-radius:16px;padding:clamp(20px,5.4vw,26px) clamp(16px,4.4vw,22px);
+  margin-top:22px;color:#fff;text-align:center;
+}
+.save-box .cap{font-size:var(--fs-sm);color:var(--sky-200);font-weight:600;margin-bottom:7px;}
+.save-box .big{font-size:var(--fs-3xl);font-weight:800;letter-spacing:-.05em;line-height:1.15;color:#7CE8C0;}
+.save-box .big small{font-size:.48em;color:rgba(255,255,255,.65);font-weight:600;margin-left:4px;}
+.save-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.13);border-radius:12px;overflow:hidden;margin-top:18px;}
+.save-grid .cell{background:#0F3054;padding:clamp(12px,3.4vw,15px) 4px;min-width:0;}
+.save-grid .u{font-size:var(--fs-xs);color:rgba(255,255,255,.62);font-weight:600;margin-bottom:5px;line-height:1.3;}
+.save-grid .n{font-size:var(--fs-md);font-weight:800;letter-spacing:-.05em;color:#fff;line-height:1.3;}
+
+.punch{
+  margin-top:18px;background:var(--red-50);border:1px solid #FFD9D2;border-radius:14px;
+  padding:clamp(16px,4.4vw,20px);text-align:center;
+}
+.punch p{font-size:var(--fs-md);font-weight:800;color:#B2321F;line-height:1.55;letter-spacing:-.04em;word-break:keep-all;}
+.punch p .n{color:var(--red-500);font-size:1.15em;font-weight:800;}
+
+/* 금리 조절 */
+.rate-tune{margin-top:18px;border-top:1px dashed var(--gray-300);padding-top:18px;}
+.rate-tune-h{font-size:var(--fs-sm);color:var(--gray-700);font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:7px;letter-spacing:-.04em;}
+.rate-tune-h svg{width:1.15em;height:1.15em;flex:none;}
+.rate-item{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+.rate-item .rl{font-size:var(--fs-sm);font-weight:800;flex:0 0 clamp(84px,23vw,104px);letter-spacing:-.045em;white-space:nowrap;}
+.rate-item .rl.r{color:var(--red-500);}
+.rate-item .rl.g{color:var(--green-500);}
+.rate-item input[type=range]{flex:1;height:44px;min-width:0;}
+.rate-item .rv-val{font-size:var(--fs-md);font-weight:800;flex:0 0 clamp(52px,14vw,64px);text-align:right;letter-spacing:-.04em;}
+.calc-disc{font-size:var(--fs-2xs);color:var(--gray-500);line-height:1.6;margin-top:16px;padding:0 2px;}
+
+.calc-cta{padding:var(--card-p);background:var(--white);border-top:1px solid var(--gray-100);}
+
+/* ---------- 비교 표 ---------- */
+.cmp{background:#fff;border-radius:18px;box-shadow:var(--shadow-md);overflow:hidden;}
+.cmp table{width:100%;border-collapse:collapse;table-layout:fixed;}
+.cmp th,.cmp td{
+  padding:clamp(13px,3.6vw,17px) clamp(5px,1.6vw,10px);
+  text-align:center;font-size:var(--fs-sm);border-bottom:1px solid var(--gray-100);
+  line-height:1.4;
+}
+.cmp thead th{font-size:var(--fs-sm);font-weight:800;padding:clamp(15px,4vw,19px) 6px;}
+.cmp thead th:nth-child(1){background:var(--gray-100);color:var(--gray-500);width:28%;}
+.cmp thead th:nth-child(2){background:#FDECE8;color:var(--red-500);}
+.cmp thead th:nth-child(3){background:var(--blue-600);color:#fff;}
+.cmp tbody th{font-weight:700;font-size:var(--fs-xs);color:var(--gray-700);background:var(--gray-100);text-align:center;}
+.cmp td.bad{color:var(--red-500);font-weight:700;background:#FFF8F6;}
+.cmp td.good{color:var(--blue-700);font-weight:800;background:#F4F9FF;}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:none;}
+
+.insight{
+  margin-top:16px;background:var(--white);border-left:4px solid var(--blue-600);
+  border-radius:0 14px 14px 0;padding:clamp(16px,4.4vw,20px);box-shadow:var(--shadow-sm);
+}
+.insight .h{font-size:var(--fs-md);font-weight:800;margin-bottom:8px;color:var(--blue-800);}
+.insight p{font-size:var(--fs-sm);color:var(--gray-700);line-height:1.85;}
+.insight p b{color:var(--red-500);}
+
+/* ---------- 대환 ---------- */
+.swap{background:#fff;border-radius:18px;padding:clamp(20px,5.4vw,26px) var(--card-p);box-shadow:var(--shadow-md);}
+.swap-flow{display:flex;align-items:center;gap:8px;margin-bottom:20px;}
+.swap-card{flex:1;border-radius:14px;padding:clamp(14px,3.8vw,18px) clamp(6px,1.8vw,14px);text-align:center;min-width:0;}
+.swap-card.from{background:var(--red-50);border:1px solid #FFD9D2;}
+.swap-card.to{background:var(--green-50);border:1px solid #C4EEDD;}
+.swap-card .k{font-size:clamp(12.6px,3.95vw,17px);font-weight:800;margin-bottom:2px;line-height:1.15;letter-spacing:-.045em;white-space:nowrap;}
+.swap-card.from .k{color:#B2321F;}
+.swap-card.to .k{color:#008156;}
+.swap-card .v{font-size:var(--fs-xl);font-weight:800;letter-spacing:-.045em;}
+.swap-card.from .v{color:var(--red-500);}
+.swap-card.to .v{color:var(--green-500);}
+.swap-arrow{
+  width:clamp(30px,8vw,36px);height:clamp(30px,8vw,36px);flex:none;border-radius:50%;
+  background:var(--navy-900);display:grid;place-items:center;color:#fff;
+  font-size:var(--fs-sm);font-weight:800;
+}
+/* 항목은 카드 폭 안에서 항상 한 줄 — 자간을 좁혀 맞춥니다. */
+.swap-list li{
+  display:flex;gap:9px;align-items:center;font-size:clamp(13.4px,4.2vw,20px);
+  color:var(--navy-900);font-weight:700;letter-spacing:-.06em;white-space:nowrap;
+  padding:14px 0;border-top:1px solid var(--gray-100);line-height:1.5;
+}
+.swap-list li:first-child{border-top:none;}
+.chk{width:1.4em;height:1.4em;flex:none;border-radius:50%;background:var(--sky-100);display:grid;place-items:center;margin-top:.15em;}
+.chk svg{width:.8em;height:.8em;stroke:var(--blue-600);stroke-width:3.2;}
+
+/* ---------- 기관/용도 ---------- */
+.org-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(7px,2vw,12px);}
+.org{background:#fff;border-radius:14px;padding:clamp(16px,4.4vw,20px) clamp(9px,2.5vw,18px);box-shadow:var(--shadow-sm);border:1px solid rgba(203,215,255,.7);}
+.org .abbr{
+  display:inline-block;font-size:var(--fs-2xs);font-weight:800;color:var(--blue-600);
+  background:var(--sky-100);padding:4px 9px;border-radius:6px;margin-bottom:9px;
+}
+.org .nm{font-size:var(--fs-md);font-weight:800;margin-bottom:6px;line-height:1.35;letter-spacing:-.04em;}
+/* 설명은 카드 폭 안에서 항상 한 줄 — 자간·어간을 좁혀 맞춥니다. */
+.org .ds{
+  font-size:clamp(10.6px,3.33vw,16.5px);color:var(--gray-500);line-height:1.5;
+  letter-spacing:-.05em;white-space:nowrap;
+}
+
+
+/* ---------- 자가진단 ---------- */
+.diag{background:#fff;border-radius:18px;box-shadow:var(--shadow-lg);overflow:hidden;}
+.diag-list{padding:8px 0;}
+.diag-item{
+  display:flex;align-items:flex-start;gap:13px;
+  padding:clamp(15px,4.1vw,19px) var(--card-p);cursor:pointer;
+  border-bottom:1px solid var(--gray-100);transition:background .15s;
+}
+.diag-item:last-child{border-bottom:none;}
+.diag-item:active{background:var(--sky-50);}
+.diag-box{
+  width:clamp(24px,6.4vw,28px);height:clamp(24px,6.4vw,28px);flex:none;
+  border-radius:8px;border:2px solid var(--gray-300);
+  background:#fff;display:grid;place-items:center;margin-top:1px;transition:.15s;
+}
+.diag-box svg{width:55%;height:55%;stroke:#fff;stroke-width:3.2;opacity:0;transition:opacity .15s;}
+.diag-item.on .diag-box{background:var(--blue-600);border-color:var(--blue-600);}
+.diag-item.on.neg .diag-box{background:var(--red-500);border-color:var(--red-500);}
+.diag-item.on .diag-box svg{opacity:1;}
+.diag-txt{flex:1;min-width:0;}
+.diag-txt .q{font-size:var(--fs-md);font-weight:700;line-height:1.45;letter-spacing:-.035em;}
+.diag-txt .s{font-size:var(--fs-xs);color:var(--gray-500);margin-top:3px;line-height:1.5;}
+.diag-item.neg .diag-txt .q::after{
+  content:'신청불가';font-size:.66em;font-weight:800;color:var(--red-500);
+  background:var(--red-50);padding:3px 7px;border-radius:5px;margin-left:7px;
+  white-space:nowrap;display:inline-block;vertical-align:middle;
+}
+
+.diag-result{padding:var(--card-p);border-top:2px solid var(--gray-100);background:var(--sky-50);}
+.diag-result .rbox{border-radius:14px;padding:clamp(18px,5vw,24px);text-align:center;transition:.25s;}
+.rbox.wait{background:var(--gray-100);}
+.rbox.ok{background:var(--green-50);border:1px solid #C4EEDD;}
+.rbox.no{background:var(--red-50);border:1px solid #FFD9D2;}
+.rbox .ico{font-size:var(--fs-2xl);margin-bottom:8px;line-height:1;}
+.rbox .h{font-size:var(--fs-lg);font-weight:800;letter-spacing:-.045em;margin-bottom:8px;line-height:1.35;}
+.rbox.ok .h{color:#008156;}
+.rbox.no .h{color:#B2321F;}
+.rbox.wait .h{color:var(--gray-500);}
+.rbox .p{font-size:var(--fs-sm);line-height:1.7;color:var(--gray-700);}
+.rbox .btn{margin-top:16px;}
+
+/* ---------- 프로세스 ---------- */
+.steps{position:relative;padding-left:6px;}
+.steps::before{
+  content:'';position:absolute;left:clamp(22px,6vw,26px);top:28px;bottom:28px;width:2px;
+  background:linear-gradient(var(--sky-200),var(--sky-200) 60%,transparent);
+}
+.step{display:flex;gap:16px;padding:12px 0;position:relative;}
+.step-n{
+  width:clamp(40px,10.5vw,46px);height:clamp(40px,10.5vw,46px);flex:none;border-radius:50%;
+  background:var(--blue-600);color:#fff;
+  display:grid;place-items:center;font-size:var(--fs-md);font-weight:800;z-index:2;
+  box-shadow:0 0 0 5px var(--sky-100);
+}
+.step-c{flex:1;background:#fff;border-radius:14px;padding:clamp(14px,3.8vw,18px) clamp(16px,4.4vw,20px);box-shadow:var(--shadow-sm);min-width:0;}
+.step-c .nm{font-size:var(--fs-md);font-weight:800;margin-bottom:4px;letter-spacing:-.04em;}
+.step-c .ds{font-size:var(--fs-sm);color:var(--gray-500);line-height:1.6;}
+.step-c .badge{font-size:.83em;font-weight:700;color:var(--blue-600);background:var(--sky-100);padding:3px 8px;border-radius:6px;margin-left:7px;white-space:nowrap;vertical-align:middle;}
+
+/* ---------- 후기 ---------- */
+.rv-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,1.8vw,12px);margin-bottom:20px;}
+.rv-sum .cell{
+  background:linear-gradient(135deg,var(--navy-900),#123A63);color:#fff;
+  border-radius:14px;padding:clamp(16px,4.4vw,20px) clamp(6px,1.9vw,16px);text-align:center;min-width:0;
+}
+/* 라벨은 칸 안에서 항상 한 줄 — 자간을 좁혀 맞춥니다. */
+.rv-sum .u{font-size:clamp(12px,3.78vw,16.5px);color:var(--sky-200);font-weight:600;margin-bottom:5px;line-height:1.3;letter-spacing:-.06em;white-space:nowrap;}
+.rv-sum .n{font-size:var(--fs-xl);font-weight:800;letter-spacing:-.05em;line-height:1.2;}
+.rv-sum .n small{font-size:.66em;font-weight:600;color:rgba(255,255,255,.62);margin-left:2px;}
+
+.rv-scroll{
+  display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;
+  padding:4px var(--pad-x) 18px;margin:0 calc(var(--pad-x) * -1);
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  overscroll-behavior-x:contain;
+  scroll-padding-left:var(--pad-x);   /* 스냅 기준을 좌측 여백에 맞춤 */
+}
+.rv-scroll::-webkit-scrollbar{display:none;}
+.rv-card{
+  flex:0 0 min(86%, 480px);scroll-snap-align:start;background:#fff;border-radius:16px;
+  box-shadow:var(--shadow-md);border:1px solid rgba(203,215,255,.7);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.rv-in{padding:clamp(16px,4.4vw,20px) clamp(16px,4.4vw,20px) clamp(14px,3.8vw,18px);flex:1;display:flex;flex-direction:column;}
+
+.rv-top{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--gray-100);margin-bottom:14px;}
+/* ▼ 사진 자리 — 비워둠. <img> 넣으면 자동으로 채워집니다 */
+.rv-photo{
+  width:clamp(62px,16.5vw,74px);height:clamp(62px,16.5vw,74px);flex:none;border-radius:50%;
+  background:var(--sky-50);display:grid;place-items:center;overflow:hidden;
+  border:1.5px dashed var(--sky-300);
+}
+.rv-photo img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
+.rv-photo:has(img){border-style:solid;border-color:var(--sky-200);}
+.rv-photo .ph{font-size:var(--fs-2xs);color:var(--sky-300);font-weight:700;letter-spacing:-.03em;}
+.rv-who{min-width:0;}
+.rv-who .nm{font-size:var(--fs-md);font-weight:800;letter-spacing:-.045em;line-height:1.3;}
+.rv-who .meta{font-size:var(--fs-xs);color:var(--gray-500);font-weight:500;margin-top:2px;}
+
+.rv-quote{
+  font-size:var(--fs-md);font-weight:800;line-height:1.52;letter-spacing:-.045em;
+  color:var(--navy-900);margin-bottom:12px;
+}
+.rv-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px;}
+.rv-tags span{
+  font-size:var(--fs-2xs);font-weight:700;color:var(--blue-700);
+  background:var(--sky-100);padding:5px 9px;border-radius:6px;letter-spacing:-.03em;
+}
+.rv-body{font-size:var(--fs-sm);line-height:1.75;color:var(--gray-500);flex:1;}
+.rv-body p + p{margin-top:10px;}
+
+.rv-res{
+  background:linear-gradient(90deg,var(--blue-700),var(--blue-600));
+  color:#fff;text-align:center;padding:clamp(14px,3.8vw,18px) 10px;
+  font-size:var(--fs-sm);font-weight:700;letter-spacing:-.035em;line-height:1.35;
+}
+.rv-res b{font-size:1.28em;font-weight:800;}
+
+/* 캐러셀 좌우 이동 버튼 — 카드 세로 중앙, 반투명 */
+.rv-wrap{position:relative;}
+.rv-nav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+  width:clamp(40px,10.5vw,48px);height:clamp(40px,10.5vw,48px);border-radius:50%;
+  background:rgba(10,37,64,.24);color:#fff;
+  font-size:clamp(24px,6.4vw,30px);font-weight:800;line-height:1;
+  display:grid;place-items:center;
+  text-shadow:0 1px 3px rgba(10,37,64,.6);
+  box-shadow:0 2px 8px rgba(10,37,64,.14);
+  transition:background .18s ease,opacity .18s ease;
+}
+.rv-nav:hover{background:rgba(10,37,64,.5);}
+.rv-nav:active{transform:translateY(-50%) scale(.92);}
+.rv-nav.prev{left:calc(var(--pad-x) * -1 + 10px);padding-right:3px;}
+.rv-nav.next{right:calc(var(--pad-x) * -1 + 10px);padding-left:3px;}
+.rv-nav[disabled]{opacity:0;pointer-events:none;}
+
+.rv-dots{display:flex;justify-content:center;gap:5px;margin-top:2px;flex-wrap:wrap;padding:0 var(--pad-x);}
+.rv-dots i{width:7px;height:7px;border-radius:50%;background:var(--sky-200);transition:.2s;}
+.rv-dots i.on{width:20px;border-radius:99px;background:var(--blue-600);}
+.rv-swipe{text-align:center;font-size:var(--fs-xs);color:var(--gray-500);font-weight:600;margin-top:14px;}
+.rv-note{margin-top:16px;font-size:var(--fs-2xs);color:var(--gray-500);line-height:1.6;text-align:center;}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border-radius:14px;margin-bottom:10px;box-shadow:var(--shadow-sm);overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;align-items:center;gap:12px;
+  padding:clamp(16px,4.4vw,20px);text-align:left;
+  font-size:var(--fs-md);font-weight:700;line-height:1.45;letter-spacing:-.035em;
+}
+.faq-q .qm{
+  width:1.45em;height:1.45em;flex:none;border-radius:6px;background:var(--sky-100);color:var(--blue-600);
+  display:grid;place-items:center;font-size:.82em;font-weight:800;
+}
+.faq-q .ar{margin-left:auto;flex:none;color:var(--gray-300);font-size:.8em;transition:transform .25s;}
+.faq-item.open .faq-q .ar{transform:rotate(180deg);color:var(--blue-600);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a-in{
+  padding:0 clamp(16px,4.4vw,20px) clamp(16px,4.4vw,20px);
+  font-size:var(--fs-sm);color:var(--gray-700);line-height:1.75;
+}
+
+/* ---------- 폼 ---------- */
+.form-card{background:#fff;border-radius:18px;padding:clamp(20px,5.4vw,28px) var(--card-p);box-shadow:var(--shadow-lg);}
+.fg{margin-bottom:18px;}
+.fg > label{display:block;font-size:var(--fs-sm);font-weight:700;margin-bottom:8px;}
+.fg > label .req{color:var(--red-500);margin-left:2px;}
+.inp{
+  width:100%;min-height:clamp(54px,14vw,60px);border-radius:12px;border:1.5px solid var(--gray-300);
+  padding:0 15px;background:#fff;transition:border-color .15s,box-shadow .15s;
+}
+.inp:focus{outline:none;border-color:var(--blue-600);box-shadow:0 0 0 3px rgba(35,71,245,.12);}
+.inp.err{border-color:var(--red-500);background:#FFFBFA;}
+/* 선택형 입력 — 드롭다운 대신 바로 누르는 버튼 */
+.chips{display:grid;gap:8px;}
+.chips.c2{grid-template-columns:repeat(2,1fr);}
+.chips.c3{grid-template-columns:repeat(3,1fr);}
+.chips.c4{grid-template-columns:repeat(4,1fr);}
+.chip{
+  min-height:clamp(48px,12.5vw,54px);border-radius:11px;
+  background:#fff;border:1.5px solid var(--gray-300);color:var(--gray-700);
+  font-size:clamp(14px,3.85vw,16.5px);font-weight:700;letter-spacing:-.05em;
+  line-height:1.25;padding:6px 3px;white-space:nowrap;
+  transition:background .14s,border-color .14s,color .14s,box-shadow .14s;
+}
+.chip:active{transform:scale(.97);}
+.chip.on{background:var(--blue-600);border-color:var(--blue-600);color:#fff;box-shadow:0 3px 10px rgba(35,71,245,.26);}
+.chips.err .chip:not(.on){border-color:#F5B9AE;background:#FFFBFA;}
+
+/* 전송 실패 안내 */
+.send-err{
+  display:none;margin-top:12px;padding:14px 16px;border-radius:12px;
+  background:var(--red-50);border:1px solid #FFD9D2;
+  font-size:var(--fs-sm);color:#B2321F;font-weight:700;line-height:1.6;
+  letter-spacing:-.035em;word-break:keep-all;
+}
+.send-err.on{display:block;}
+.send-err a{color:var(--red-500);font-weight:800;text-decoration:underline;}
+
+/* 전송 중 버튼 */
+.btn[disabled]{opacity:.55;pointer-events:none;}
+
+.err-msg{font-size:var(--fs-xs);color:var(--red-500);margin-top:6px;font-weight:600;display:none;}
+.err-msg.on{display:block;}
+
+.agree{background:var(--sky-50);border-radius:12px;padding:clamp(14px,3.8vw,18px);margin-bottom:18px;}
+.ag-row{display:flex;align-items:flex-start;gap:11px;padding:9px 0;cursor:pointer;}
+.ag-box{
+  width:clamp(22px,5.8vw,25px);height:clamp(22px,5.8vw,25px);flex:none;border-radius:6px;
+  border:2px solid var(--gray-300);background:#fff;
+  display:grid;place-items:center;margin-top:1px;transition:.15s;
+}
+.ag-box svg{width:52%;height:52%;stroke:#fff;stroke-width:3.2;opacity:0;}
+.ag-row.on .ag-box{background:var(--blue-600);border-color:var(--blue-600);}
+.ag-row.on .ag-box svg{opacity:1;}
+.ag-tx{flex:1;font-size:var(--fs-sm);line-height:1.5;color:var(--gray-700);min-width:0;}
+.ag-tx .tagr{color:var(--red-500);font-weight:700;}
+.ag-tx .tago{color:var(--gray-500);font-weight:700;}
+.ag-more{font-size:var(--fs-xs);color:var(--gray-500);text-decoration:underline;margin-left:auto;flex:none;padding-left:10px;}
+.ag-detail{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.ag-detail-in{
+  font-size:var(--fs-xs);color:var(--gray-500);line-height:1.7;background:#fff;border-radius:9px;
+  padding:clamp(12px,3.4vw,16px);margin:6px 0 2px;border:1px solid var(--gray-100);
+}
+.ag-detail-in b{color:var(--gray-700);}
+.ag-doclink{
+  display:inline-block;margin-top:9px;font-size:var(--fs-xs);font-weight:700;
+  color:var(--blue-600);text-decoration:underline;text-underline-offset:2px;
+}
+
+/* 완료 화면 */
+.done{display:none;text-align:center;padding:clamp(40px,11vw,56px) var(--card-p);}
+.done.on{display:block;}
+.done-ico{
+  width:clamp(76px,20vw,90px);height:clamp(76px,20vw,90px);margin:0 auto 20px;
+  border-radius:50%;background:var(--green-50);
+  display:grid;place-items:center;animation:pop .45s cubic-bezier(.3,1.4,.5,1);
+}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.done-ico svg{width:48%;height:48%;stroke:var(--green-500);stroke-width:3;}
+.done h3{font-size:var(--fs-2xl);font-weight:800;letter-spacing:-.045em;margin-bottom:12px;line-height:1.35;}
+.done p{font-size:var(--fs-sm);color:var(--gray-500);line-height:1.7;margin-bottom:22px;}
+.done .sum{
+  background:var(--sky-50);border-radius:12px;padding:clamp(14px,3.8vw,18px);
+  font-size:var(--fs-sm);color:var(--gray-700);text-align:left;line-height:1.85;margin-bottom:22px;
+}
+.done .sum b{color:var(--navy-900);}
+
+/* ---------- 푸터 ---------- */
+.footer{
+  background:#0A1B2E;color:rgba(255,255,255,.55);
+  padding:clamp(30px,8vw,40px) var(--pad-x) calc(clamp(30px,8vw,40px) + var(--bar-h));
+  font-size:var(--fs-xs);line-height:1.8;
+}
+.footer .disc{
+  background:rgba(255,255,255,.06);border-radius:10px;
+  padding:clamp(13px,3.6vw,17px) clamp(14px,3.8vw,18px);margin-bottom:18px;
+  border-left:3px solid var(--sky-300);color:rgba(255,255,255,.8);
+  font-size:var(--fs-xs);line-height:1.7;
+}
+.footer .biz p{margin-bottom:4px;}
+[data-biz].todo{background:#FFE08A;color:#5A4300 !important;padding:0 5px;border-radius:4px;text-decoration:none;}
+.footer .ftel{color:rgba(255,255,255,.88);text-decoration:underline;font-weight:600;}
+.footer .links{display:flex;gap:18px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);}
+.footer .flink{
+  color:rgba(255,255,255,.65);font-size:var(--fs-xs);font-weight:600;
+  text-decoration:underline;text-underline-offset:3px;padding:4px 0;
+}
+.footer .flink.strong{color:#fff;font-weight:800;}
+.footer .cr{margin-top:16px;color:rgba(255,255,255,.32);font-size:var(--fs-2xs);}
+
+/* ---------- 약관 / 방침 모달 ---------- */
+.doc{
+  position:fixed;inset:0;z-index:100;display:none;
+  background:rgba(10,27,46,.5);
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+}
+.doc.on{display:block;}
+.doc-panel{
+  position:absolute;left:50%;transform:translateX(-50%);
+  bottom:0;width:100%;max-width:var(--wrap);height:92%;
+  background:#fff;border-radius:20px 20px 0 0;
+  display:flex;flex-direction:column;overflow:hidden;
+  animation:slideUp .28s cubic-bezier(.2,.8,.3,1);
+}
+@keyframes slideUp{from{transform:translate(-50%,100%)}to{transform:translate(-50%,0)}}
+.doc-head{
+  flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:clamp(18px,5vw,22px) var(--card-p) clamp(14px,3.8vw,18px);
+  border-bottom:1px solid var(--gray-100);background:#fff;
+}
+.doc-head h3{font-size:var(--fs-lg);font-weight:800;letter-spacing:-.045em;}
+.doc-close{
+  width:clamp(36px,9.5vw,42px);height:clamp(36px,9.5vw,42px);border-radius:50%;background:var(--gray-100);
+  display:grid;place-items:center;font-size:var(--fs-lg);color:var(--gray-500);line-height:1;flex:none;
+}
+.doc-body{
+  flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  padding:clamp(18px,5vw,24px) var(--card-p) calc(32px + env(safe-area-inset-bottom));
+  font-size:var(--fs-sm);line-height:1.8;color:var(--gray-700);
+}
+.doc-body h4{
+  font-size:var(--fs-md);font-weight:800;color:var(--navy-900);
+  margin:26px 0 10px;padding-left:10px;border-left:3px solid var(--blue-600);line-height:1.4;
+}
+.doc-body h4:first-child{margin-top:0;}
+.doc-body h5{font-size:var(--fs-sm);font-weight:800;color:var(--blue-800);margin:16px 0 6px;}
+.doc-body p{margin-bottom:9px;}
+.doc-body ul{margin:6px 0 11px;padding-left:18px;}
+.doc-body li{margin-bottom:4px;}
+.doc-body .box{
+  background:var(--sky-50);border:1px solid var(--sky-200);border-radius:11px;
+  padding:clamp(13px,3.6vw,17px) clamp(14px,3.8vw,18px);margin:10px 0 14px;
+  font-size:var(--fs-xs);line-height:1.8;
+}
+.doc-body .box b{color:var(--navy-900);}
+.doc-body .warn{
+  background:#FFFBF2;border:1px solid #FFE3B0;border-radius:11px;
+  padding:clamp(13px,3.6vw,17px) clamp(14px,3.8vw,18px);margin:10px 0 14px;
+  font-size:var(--fs-xs);line-height:1.8;color:#8A5A00;
+}
+.doc-body .partners{font-size:var(--fs-xs);color:var(--gray-500);line-height:1.9;}
+.doc-body .foot-note{
+  margin-top:28px;padding-top:16px;border-top:1px solid var(--gray-100);
+  font-size:var(--fs-xs);color:var(--gray-500);font-weight:600;line-height:1.7;
+}
+body.doc-open{overflow:hidden;}
+
+/* ---------- 하단 고정 CTA ---------- */
+.fixbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:70;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-top:1px solid var(--gray-100);
+  padding:10px var(--pad-x) calc(10px + env(safe-area-inset-bottom));
+  box-shadow:0 -4px 20px rgba(10,37,64,.08);
+}
+.fixbar-in{max-width:var(--wrap);margin:0 auto;display:flex;gap:9px;}
+.fixbar .btn{min-height:clamp(56px,14.5vw,62px);font-size:var(--fs-md);}
+.fixbar .btn-main{flex:1;}
+
+/* ---------- 스크롤 리빌 ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.7,.3,1);}
+.rv.in{opacity:1;transform:none;}
+
+/* ============================================================
+   반응형 보정
+   기본 스케일이 유동(clamp)이라 아래는 "레이아웃"만 손봅니다.
+   ============================================================ */
+
+/* 초소형 (아이폰 SE 등 ~359px) : 3열 그리드가 좁아지는 구간 */
+@media (max-width:359px){
+  :root{ --pad-x:16px; }
+  .cond-card{padding:14px 3px;}
+  .cond-card .v{letter-spacing:-.07em;}
+  .save-grid .n{font-size:14.2px;letter-spacing:-.06em;}
+  .presets{grid-template-columns:repeat(2,1fr);}
+  .cmp th,.cmp td{padding:12px 4px;}
+  .rate-item .rl{flex-basis:76px;font-size:14.2px;}
+}
+
+/* 가로모드 (낮은 높이) : 히어로가 화면을 다 먹지 않도록 */
+@media (max-height:520px) and (orientation:landscape){
+  .hero{padding-top:26px;padding-bottom:30px;}
+  .hero h1{font-size:30px;}
+  .scroll-hint{display:none;}
+  .doc-panel{height:98%;}
+}
+
+/* 태블릿·데스크톱 : 컬럼 폭이 최대치에 도달한 구간 */
+@media (min-width:601px){
+  .rv-card{flex-basis:440px;}
+  .fixbar{padding-left:0;padding-right:0;}
+  .fixbar-in{padding:0 var(--pad-x);}
+}
+
+/* 큰 화면에서 좌우 여백 배경 */
+@media (min-width:900px){
+  body{background:linear-gradient(160deg,#E8F1F8,#D3E3F0);}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *{animation:none!important;transition:none!important;}
+  .rv{opacity:1;transform:none;}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ 상단 바 ══════════ -->
+<header class="gnb">
+  <div class="gnb-in">
+    <div class="logo">
+      <span class="logo-mark">
+        <svg viewBox="0 0 800 800" aria-hidden="true"><rect width="800" height="800" fill="#2347F5"/><path d="M365 250V330C365 430 290 520 195 575M365 330C365 430 440 520 535 575" fill="none" stroke="#fff" stroke-width="78" stroke-linecap="round" stroke-linejoin="round"/><path d="M570 215V365M495 290H645" stroke="#FF8A65" stroke-width="54" stroke-linecap="round"/></svg>
+      </span>
+      사장플러스
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- ══════════ ① HERO ══════════ -->
+  <section class="hero">
+    <span class="hero-badge"><i class="dot"></i>2027년 정책자금 상담 접수중</span>
+    <h1>
+      아직도 <span class="rate strike">연 15%</span><br>
+      2금융권 쓰고 계세요?
+    </h1>
+    <p class="hero-sub">
+      저축은행 · 캐피탈 · 카드론 평균 <b>연 15%</b><br>
+      정책자금은 <b>연 2~5%</b>, 최대 <b>50억</b>입니다.
+    </p>
+
+    <div class="cond">
+      <div class="cond-card">
+        <div class="cond-ico"><span class="emo">💰</span></div>
+        <div class="k">지원 한도</div>
+        <div class="v">최대 50억</div>
+      </div>
+      <div class="cond-card">
+        <div class="cond-ico"><span class="emo">📉</span></div>
+        <div class="k">적용 금리</div>
+        <div class="v">연 2~5<small>%</small></div>
+      </div>
+      <div class="cond-card">
+        <div class="cond-ico"><span class="emo">🏪</span></div>
+        <div class="k">신청 대상</div>
+        <div class="v">사업자</div>
+      </div>
+    </div>
+
+    <div class="notice-strip">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+      <p><b>단, 국세 체납 또는 대출·카드대금<br>연체 중인 경우 <span class="blink">신청이 불가합니다.</span></b></p>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#calc" data-track="cta_hero_calc">
+        내 이자 얼마나 줄어들까? <span class="btn-arrow">›</span>
+      </a>
+    </div>
+
+    <div class="scroll-hint">
+      30초면 확인됩니다
+      <span>⌄</span>
+    </div>
+  </section>
+
+  <!-- ══════════ ③ 이자 차액 계산기 (핵심) ══════════ -->
+  <section class="sec sec--sky50" id="calc">
+    <div class="rv" style="text-align:center;margin-bottom:22px;">
+      <span class="eyebrow">이자 차액 계산기</span>
+      <h2 class="t">1년에 <em>얼마</em>를 이자로<br><span class="red">버리고</span> 계신가요?</h2>
+    </div>
+
+    <div class="calc rv">
+      <div class="calc-head">
+        <div class="calc-amt">
+          <div class="lbl">대출(희망) 금액</div>
+          <div class="big num" id="amtLabel">1억원</div>
+        </div>
+      </div>
+
+      <div class="slider-wrap">
+        <input type="range" id="amtRange" min="1000" max="200000" step="1000" value="10000" aria-label="대출 금액">
+        <div class="range-minmax"><span>1,000만원</span><span>20억원</span></div>
+      </div>
+
+      <div class="presets" id="presets">
+        <button class="preset" data-v="5000">5천만</button>
+        <button class="preset on" data-v="10000">1억</button>
+        <button class="preset" data-v="30000">3억</button>
+        <button class="preset" data-v="50000">5억</button>
+      </div>
+
+      <div class="calc-body">
+        <p class="calc-mode-note" id="modeNote">거치기간 중 매달 내는 이자 기준</p>
+
+        <div class="bar-row">
+          <div class="bar-top">
+            <div class="bar-name"><span class="tag tag-red">2금융권</span><span id="lbl2f">연 15%</span></div>
+            <div class="bar-val red num" id="val2f">125만원</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill red" id="bar2f" style="width:100%"></div></div>
+        </div>
+
+        <div class="bar-row" style="margin-bottom:4px;">
+          <div class="bar-top">
+            <div class="bar-name"><span class="tag tag-green">정책자금</span><span id="lblPf">연 3%</span></div>
+            <div class="bar-val green num" id="valPf">25만원</div>
+          </div>
+          <div class="bar-track"><div class="bar-fill green" id="barPf" style="width:20%"></div></div>
+        </div>
+
+        <div class="save-box">
+          <div class="cap" id="saveCap">정책자금으로 바꾸면 매달</div>
+          <div class="big num" id="saveMonth">100만원<small>절약</small></div>
+          <div class="save-grid">
+            <div class="cell"><div class="u">주 단위</div><div class="n num" id="saveWeek">23만원</div></div>
+            <div class="cell"><div class="u">월 단위</div><div class="n num" id="saveMonth2">100만원</div></div>
+            <div class="cell"><div class="u">연 단위</div><div class="n num" id="saveYear">1,200만원</div></div>
+          </div>
+        </div>
+
+        <div class="punch">
+          <p id="punchLine">
+            매주 <span class="n num" id="punchWeek">23만원</span>,<br>
+            하루 <span class="n num" id="punchDay">3.3만원</span>을<br>
+            이자로 버리고 있습니다.
+          </p>
+        </div>
+
+        <!-- 금리·기간 조절 -->
+        <div class="rate-tune">
+          <div class="rate-tune-h">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+            내 조건에 맞게 조절하기
+          </div>
+          <div class="rate-item">
+            <span class="rl r">2금융 금리</span>
+            <input type="range" id="r2f" min="8" max="24" step="0.5" value="15" aria-label="2금융권 금리">
+            <span class="rv-val num" id="r2fVal">15%</span>
+          </div>
+          <div class="rate-item">
+            <span class="rl g">정책자금 금리</span>
+            <input type="range" id="rPf" min="2" max="5" step="0.1" value="3" aria-label="정책자금 금리">
+            <span class="rv-val num" id="rPfVal">3%</span>
+          </div>
+        </div>
+
+        <p class="calc-disc">
+          ※ 위 금액은 이해를 돕기 위한 <b>예시 계산</b>이며, 실제 금리·한도·상환조건은 신청 기관과 심사 결과에 따라 달라집니다.
+        </p>
+      </div>
+
+      <div class="calc-cta">
+        <a class="btn btn-primary" href="#apply" data-track="cta_calc">
+          내 절감액 정확히 진단받기 <span class="btn-arrow">›</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ④ 비교표 ══════════ -->
+  <section class="sec sec--sky">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">한눈에 비교</span>
+      <h2 class="t">금리 말고도<br><span class="hl">차이가 큽니다</span></h2>
+    </div>
+
+    <div class="cmp rv">
+      <table>
+        <thead>
+          <tr><th>구분</th><th>2금융권</th><th>정책자금</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>평균 금리</th><td class="bad">연 12~20%</td><td class="good">연 2~5%</td></tr>
+          <tr><th>한도</th><td class="bad">소액 위주</td><td class="good">최대 50억</td></tr>
+          <tr><th>상환 기간</th><td class="bad">1~5년</td><td class="good">5~10년</td></tr>
+          <tr><th>거치 기간</th><td class="bad">거의 없음</td><td class="good">평균 2~5년</td></tr>
+          <tr><th>신용점수<br>영향</th><td class="bad">하락 위험 큼</td><td class="good">영향 적음</td></tr>
+          <tr><th>중도상환<br>수수료</th><td class="bad">있음</td><td class="good">면제·최소</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="insight rv">
+      <div class="h">💡 진짜 손해는 '금리'가 아닙니다</div>
+      <p>
+        2금융권은 <b>이용하는 순간 신용점수가 떨어집니다.</b><br>
+        점수가 떨어지면 이후 1금융권·정책자금 심사에서 불리해지고,<br>
+        결국 다시 2금융권으로 돌아가는 악순환에 빠집니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑤ 대환 ══════════ -->
+  <section class="sec sec--sky50">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">대환 · 갈아타기</span>
+      <h2 class="t">이미 쓰고 있는 대출도<br><em>갈아탈 수 있습니다</em></h2>
+    </div>
+
+    <div class="swap rv">
+      <div class="swap-flow">
+        <div class="swap-card from">
+          <div class="k">현재 · 2금융권</div>
+          <div class="v">연 15%</div>
+        </div>
+        <div class="swap-arrow">›</div>
+        <div class="swap-card to">
+          <div class="k">전환 후 · 정책자금</div>
+          <div class="v">연 3%</div>
+        </div>
+      </div>
+      <ul class="swap-list">
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>저축은행 · 캐피탈 · 카드론 이용 중인 사업자</li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>매달 이자 부담으로 운영자금이 부족한 경우</li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>상환 기간을 늘려 월 부담을 낮추고 싶은 경우</li>
+        <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>연체 없이 정상 상환 중인 경우</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑥ 정책자금이란 ══════════ -->
+  <section class="sec sec--sky">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">정책자금이란?</span>
+      <h2 class="t">국가가 사업자를 위해<br>운영하는 <em>저금리 자금</em></h2>
+    </div>
+
+    <div class="org-grid rv">
+      <div class="org">
+        <span class="abbr">중진공</span>
+        <div class="nm">중소벤처기업<br>진흥공단</div>
+        <div class="ds">중소기업 자금 지원</div>
+      </div>
+      <div class="org">
+        <span class="abbr">소진공</span>
+        <div class="nm">소상공인시장<br>진흥공단</div>
+        <div class="ds">소상공인 자금 지원</div>
+      </div>
+      <div class="org">
+        <span class="abbr">기보</span>
+        <div class="nm">기술보증기금</div>
+        <div class="ds">기술력 기반 기업 지원</div>
+      </div>
+      <div class="org">
+        <span class="abbr">신보</span>
+        <div class="nm">신용보증기금</div>
+        <div class="ds">신용 및 매출 기반 기업 지원</div>
+      </div>
+      <div class="org">
+        <span class="abbr">지역신보</span>
+        <div class="nm">신용보증재단</div>
+        <div class="ds">지역 소상공인 및 소기업 지원</div>
+      </div>
+      <div class="org">
+        <span class="abbr">무보</span>
+        <div class="nm">무역보험공사</div>
+        <div class="ds">수출입 및 해외투자 기업 지원</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑦ 자가진단 ══════════ -->
+  <section class="sec sec--sky50" id="diag">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">30초 자가진단</span>
+      <h2 class="t">나는 신청할 수<br><span class="hl">있을까?</span></h2>
+    </div>
+
+    <div class="diag rv">
+      <div class="diag-list" id="diagList">
+        <div class="diag-item pos" data-type="pos">
+          <span class="diag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div class="diag-txt">
+            <div class="q">사업자등록증을 보유하고 있다</div>
+            <div class="s">개인 · 법인 모두 가능 (예정자도 상담 가능)</div>
+          </div>
+        </div>
+        <div class="diag-item swap" data-type="swap">
+          <span class="diag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div class="diag-txt">
+            <div class="q">2금융권 대출을 이용 중이다</div>
+            <div class="s">저축은행 · 캐피탈 · 카드론 (연체는 없음)</div>
+          </div>
+        </div>
+        <div class="diag-item neg" data-type="neg">
+          <span class="diag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div class="diag-txt">
+            <div class="q">국세를 체납 중이다</div>
+            <div class="s">국세 · 지방세 체납 시 신청 불가</div>
+          </div>
+        </div>
+        <div class="diag-item neg" data-type="neg">
+          <span class="diag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div class="diag-txt">
+            <div class="q">대출 원리금을 연체 중이다</div>
+            <div class="s">현재 연체가 진행 중인 경우</div>
+          </div>
+        </div>
+        <div class="diag-item neg" data-type="neg">
+          <span class="diag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <div class="diag-txt">
+            <div class="q">카드대금을 연체 중이다</div>
+            <div class="s">신용카드 결제대금 연체 포함</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="diag-result">
+        <div class="rbox wait" id="diagBox">
+          <div class="ico">👆</div>
+          <div class="h">해당 항목을 선택해주세요</div>
+          <div class="p">선택하시면 신청 가능 여부를<br>바로 알려드립니다.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑧ 프로세스 ══════════ -->
+  <section class="sec sec--sky">
+    <div class="rv" style="text-align:center;margin-bottom:22px;">
+      <span class="eyebrow">진행 절차</span>
+      <h2 class="t">신청부터 실행까지<br><em>4단계</em></h2>
+    </div>
+
+    <div class="steps rv">
+      <div class="step">
+        <div class="step-n">1</div>
+        <div class="step-c">
+          <div class="nm">상담 신청<span class="badge">1분</span></div>
+          <div class="ds">아래 양식에 기본 정보만 남겨주세요.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <div class="step-c">
+          <div class="nm">자금 진단<span class="badge">무료</span></div>
+          <div class="ds">업종·업력·매출을 확인해 신청 가능한 자금과 예상 한도를 안내합니다.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <div class="step-c">
+          <div class="nm">서류 · 사업계획 준비</div>
+          <div class="ds">기관별 요구 서류와 사업계획서 작성을 함께 진행합니다.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <div class="step-c">
+          <div class="nm">심사 · 자금 실행</div>
+          <div class="ds">기관 심사 후 승인 시 자금이 실행됩니다.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑨ 고객 후기 ══════════ -->
+  <!-- ============================================================
+       ▼▼▼ 사진 교체 지점 ▼▼▼
+       각 카드의 <div class="rv-photo"> 안에 있는
+         <span class="ph">사진</span>
+       을 아래처럼 바꾸면 사진이 채워집니다.
+         <img src="00_IMAGE/review01.jpg" alt="">
+       (원형으로 잘리므로 정사각형 이미지를 권장합니다)
+       ============================================================ -->
+  <section class="sec sec--sky50">
+    <div class="rv" style="text-align:center;margin-bottom:18px;">
+      <span class="eyebrow">실제 고객 후기</span>
+      <h2 class="t">먼저 받으신<br><em>대표님들의 이야기</em></h2>
+    </div>
+
+    <div class="rv-sum rv">
+      <div class="cell">
+        <div class="u">진단 비용</div>
+        <div class="n num">0<small>원</small></div>
+      </div>
+      <div class="cell">
+        <div class="u">상담 연락</div>
+        <div class="n num">1<small>영업일 이내</small></div>
+      </div>
+      <div class="cell">
+        <div class="u">진단 대상 기관</div>
+        <div class="n num">6<small>곳</small></div>
+      </div>
+    </div>
+
+    <div class="rv-wrap">
+      <button type="button" class="rv-nav prev" id="rvPrev" aria-label="이전 후기">&#8249;</button>
+      <button type="button" class="rv-nav next" id="rvNext" aria-label="다음 후기">&#8250;</button>
+      <div class="rv-scroll" id="rvScroll">
+      <!-- 후기 01 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p01.jpg" fetchpriority="high" alt="요식업 · 김OO 40대 고객"
+                 width="240" height="240" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">요식업 &middot; 김OO</div>
+              <div class="meta">40대/남성/창업 2년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;서류나 절차 하나하나를 책임지고 챙겨준다고 느껴졌습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#2주만에 승인</span><span>#체계적인 시스템</span><span>#상세한 피드백</span></div>
+          <div class="rv-body"><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다.</p><p>처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요.</p></div>
+        </div>
+        <div class="rv-res"><b>8천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 02 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p02.jpg" alt="제조업 · 이OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">제조업 &middot; 이OO</div>
+              <div class="meta">50대/여성/창업 3년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;전문가처럼 필요한 부분을 짚어주는 피드백이 결정적이었습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#체계적인 시스템</span><span>#친절한 상담</span><span>#총 3회 승인</span></div>
+          <div class="rv-body"><p>중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 서류 준비부터 방향 제시까지, 전반적인 흐름이 정말 명확했어요. 무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요.</p><p>제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요. 자금뿐만 아니라 앞으로의 사업 방향까지도 조언을 주셔서 유익했습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>총 3회, 5억 5천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 03 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p03.jpg" alt="서비스업 · 김OO 30대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">서비스업 &middot; 김OO</div>
+              <div class="meta">30대/남성/창업 2년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;서류나 절차 하나하나를 책임지고 챙겨준다고 느껴졌습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#총 6회 승인</span><span>#상세한 피드백</span><span>#빠른 진행 속도</span></div>
+          <div class="rv-body"><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다.</p><p>처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요.</p></div>
+        </div>
+        <div class="rv-res"><b>1억 2천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 04 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p04.jpg" alt="도소매업 · 김OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">도소매업 &middot; 김OO</div>
+              <div class="meta">50대/남성/창업 3년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;누구보다 제 사업을 잘 이해해주는 느낌이라 바로 맡겼습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#상세한 피드백</span><span>#빠른 소통</span><span>#체계적인 시스템</span></div>
+          <div class="rv-body"><p>예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다. 제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요.</p><p>중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요.</p></div>
+        </div>
+        <div class="rv-res"><b>2억</b> 승인 완료</div>
+      </div>
+      <!-- 후기 06 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p06.jpg" alt="도소매업 · 이OO 30대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">도소매업 &middot; 이OO</div>
+              <div class="meta">30대/여성/창업 1년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;거창한 말 없이 결과로 증명한 신뢰가 있었습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#친절한 상담</span><span>#빠른 자금확보</span><span>#체계적인 시스템</span></div>
+          <div class="rv-body"><p>제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요. 자금뿐만 아니라 앞으로의 사업 방향까지도 조언을 주셔서 유익했습니다.</p><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>1억 4천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 07 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p07.jpg" alt="요식업 · 김OO 30대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">요식업 &middot; 김OO</div>
+              <div class="meta">30대/남성/창업 2년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;이전 업체와 달리 진짜 현실적으로 설명해줘서 선택했습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#체계적인 시스템</span><span>#총 6회 승인</span><span>#빠른 자금확보</span></div>
+          <div class="rv-body"><p>처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요.</p><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 서류 준비부터 방향 제시까지, 전반적인 흐름이 정말 명확했어요. 무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요.</p></div>
+        </div>
+        <div class="rv-res"><b>총 6회, 4억 7천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 08 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p08.jpg" alt="정보통신업 · 이OO 40대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">정보통신업 &middot; 이OO</div>
+              <div class="meta">40대/여성/창업 1년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;서류만 해주는 곳이 아니라 &lsquo;결과&rsquo;를 만들어주는 곳이었어요.&rdquo;</p>
+          <div class="rv-tags"><span>#빠른 자금확보</span><span>#체계적인 시스템</span><span>#친절한 상담</span></div>
+          <div class="rv-body"><p>자금뿐만 아니라 앞으로의 사업 방향까지도 조언을 주셔서 유익했습니다. 생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다.</p><p>제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다. 중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>4억</b> 승인 완료</div>
+      </div>
+      <!-- 후기 09 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p09.jpg" alt="도소매업 · 김OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">도소매업 &middot; 김OO</div>
+              <div class="meta">50대/남성/창업 13년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;막막한 상황에서 방향을 정확히 짚어줘서 신뢰가 갔습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#빠른 소통</span><span>#친절한 상담</span><span>#빠른 자금확보</span></div>
+          <div class="rv-body"><p>제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요. 자금뿐만 아니라 앞으로의 사업 방향까지도 조언을 주셔서 유익했습니다.</p><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>3억</b> 승인 완료</div>
+      </div>
+      <!-- 후기 10 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p10.jpg" alt="제조업 · 이OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">제조업 &middot; 이OO</div>
+              <div class="meta">50대/여성/창업 8년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;자금 한 번 받고 끝이 아니라, 다음 단계까지 그려줘서 좋았습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#총 3회 승인</span><span>#체계적인 시스템</span><span>#빠른 진행 속도</span></div>
+          <div class="rv-body"><p>사실 기대를 크게 안 했는데 결과가 너무 좋아서 주변에도 추천했습니다. 생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다.</p><p>처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 서류 준비부터 방향 제시까지, 전반적인 흐름이 정말 명확했어요.</p></div>
+        </div>
+        <div class="rv-res"><b>총 3회, 7억 6천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 11 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p11.jpg" alt="제조업 · 이OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">제조업 &middot; 이OO</div>
+              <div class="meta">50대/여성/창업 2년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;시간 낭비 없이 바로 실행 가능한 전략이 있어서 결정했어요.&rdquo;</p>
+          <div class="rv-tags"><span>#빠른 진행 속도</span><span>#상세한 피드백</span><span>#총 2회 승인</span></div>
+          <div class="rv-body"><p>사실 기대를 크게 안 했는데 결과가 너무 좋아서 주변에도 추천했습니다. 자금뿐만 아니라 앞으로의 사업 방향까지도 조언을 주셔서 유익했습니다. 무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요.</p><p>제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>총 2회, 6억</b> 승인 완료</div>
+      </div>
+      <!-- 후기 12 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p12.jpg" alt="도소매업 · 이OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">도소매업 &middot; 이OO</div>
+              <div class="meta">50대/여성/창업 5년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;다른 곳과 비교했을 때, 진행 속도가 눈에 띄게 빨랐습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#상세한 피드백</span><span>#빠른 자금확보</span><span>#체계적인 시스템</span></div>
+          <div class="rv-body"><p>무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요. 중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다.</p><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>2억 5천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 13 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p13.jpg" alt="정보통신업 · 이OO 50대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">정보통신업 &middot; 이OO</div>
+              <div class="meta">50대/남성/창업 5년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;한 번도 자금을 받은 적 없던 저에게 6건이나 승인된 게 믿기지 않았습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#상세한 피드백</span><span>#빠른 소통</span><span>#체계적인 시스템</span></div>
+          <div class="rv-body"><p>생각보다 너무 친절하고 빠르게 진행되어서 깜짝 놀랐습니다. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다. 처음에는 기대 반, 걱정 반으로 연락을 드렸습니다.</p><p>단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다. 제가 잘 몰랐던 부분들을 하나하나 짚어주셔서 과정이 쉬웠어요.</p></div>
+        </div>
+        <div class="rv-res"><b>총 6회, 12억</b> 승인 완료</div>
+      </div>
+      <!-- 후기 14 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p14.jpg" alt="요식업 · 박OO 40대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">요식업 &middot; 박OO</div>
+              <div class="meta">40대/남성/창업 4년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;첫 통화부터 끝까지 말이 아닌 행동으로 보여준 곳이었습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#빠른 자금확보</span><span>#빠른 소통</span><span>#상세한 피드백</span></div>
+          <div class="rv-body"><p>중간중간 피드백이 너무 꼼꼼하고 체계적으로 와서 든든했습니다. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다. 단순한 컨설팅이 아니라 실질적인 실행력을 만들어 주는 곳이었습니다.</p><p>무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요.</p></div>
+        </div>
+        <div class="rv-res"><b>1억 3천</b> 승인 완료</div>
+      </div>
+      <!-- 후기 15 -->
+      <div class="rv-card">
+        <div class="rv-in">
+          <div class="rv-top">
+            <div class="rv-photo"><img src="images/p15.jpg" alt="제조업 · 최OO 30대 고객"
+                 width="240" height="240" loading="lazy" decoding="async"></div>
+            <div class="rv-who">
+              <div class="nm">제조업 &middot; 최OO</div>
+              <div class="meta">30대/여성/창업 3년차</div>
+            </div>
+          </div>
+          <p class="rv-quote">&ldquo;자금 확보가 목적이 아니라 사업 흐름 전체를 이해시켜줬습니다.&rdquo;</p>
+          <div class="rv-tags"><span>#상세한 피드백</span><span>#체계적인 시스템</span><span>#총 8회 승인</span></div>
+          <div class="rv-body"><p>서류 준비부터 방향 제시까지, 전반적인 흐름이 정말 명확했어요. 처음에는 기대 반, 걱정 반으로 연락을 드렸습니다. 사실 기대를 크게 안 했는데 결과가 너무 좋아서 주변에도 추천했습니다.</p><p>무엇보다 제가 이해할 수 있도록 상세하게 설명해주셔서 신뢰가 갔어요. 예상보다 훨씬 많은 자금이 확보되어서 사업에 큰 도움이 되었습니다.</p></div>
+        </div>
+        <div class="rv-res"><b>총 8회, 21억</b> 승인 완료</div>
+      </div>
+      </div>
+    </div>
+
+    <div class="rv-dots" id="rvDots"></div>
+  </section>
+  <!-- ▲▲▲ 후기 섹션 끝 ▲▲▲ -->
+
+  <!-- ══════════ ⑩ FAQ ══════════ -->
+  <section class="sec sec--sky">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">자주 묻는 질문</span>
+      <h2 class="t">궁금한 점,<br><em>미리 정리했습니다</em></h2>
+    </div>
+
+    <div class="rv" id="faq">
+      <div class="faq-item">
+        <button class="faq-q"><span class="qm">Q</span>업력이 짧아도 신청할 수 있나요?<span class="ar">⌄</span></button>
+        <div class="faq-a"><div class="faq-a-in">가능합니다. 창업 초기 사업자를 위한 창업자금 제도가 별도로 운영됩니다. 다만 업력에 따라 신청 가능한 자금 종류와 한도가 달라지므로, 진단을 통해 맞는 자금을 안내해 드립니다.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span class="qm">Q</span>신용점수가 낮아도 되나요?<span class="ar">⌄</span></button>
+        <div class="faq-a"><div class="faq-a-in">기관과 자금 종류에 따라 기준이 다릅니다. 신용점수 외에 매출, 업종, 기술력 등을 함께 평가하므로 점수만으로 판단하기 어렵습니다. 다만 <b>현재 연체가 진행 중이라면 신청이 불가</b>합니다.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span class="qm">Q</span>기존 대출이 있어도 되나요?<span class="ar">⌄</span></button>
+        <div class="faq-a"><div class="faq-a-in">네, 연체 없이 정상 상환 중이라면 가능합니다. 오히려 고금리 대출을 정책자금으로 대환해 이자 부담을 줄이는 것이 일반적인 활용 방법입니다.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span class="qm">Q</span>기간은 얼마나 걸리나요?<span class="ar">⌄</span></button>
+        <div class="faq-a"><div class="faq-a-in">기관·자금 종류·서류 준비 상황에 따라 다르며, 일반적으로 신청부터 실행까지 <b>최소 2주에서 6주</b> 정도 소요됩니다. 정확한 일정은 진단 시 안내해 드립니다.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span class="qm">Q</span>정말 최대 50억까지 되나요?<span class="ar">⌄</span></button>
+        <div class="faq-a"><div class="faq-a-in">50억은 제도상 <b>최대 한도</b>이며, 모든 신청자에게 적용되는 금액이 아닙니다. 실제 한도는 매출·업종·재무 상태·기관 심사 결과에 따라 결정됩니다.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑪ 신청 폼 ══════════ -->
+  <section class="sec sec--sky50" id="apply">
+    <div class="rv" style="text-align:center;margin-bottom:20px;">
+      <span class="eyebrow">무료 자금진단 신청</span>
+      <h2 class="t">1분이면 충분합니다</h2>
+      <p class="lead">담당 컨설턴트가 확인 후 연락드립니다.</p>
+    </div>
+
+    <div class="form-card rv">
+      <form id="leadForm" novalidate>
+        <div class="fg">
+          <label for="fName">성함<span class="req">*</span></label>
+          <input class="inp" type="text" id="fName" name="name" placeholder="홍길동" autocomplete="name">
+          <div class="err-msg" id="eName">성함을 입력해주세요.</div>
+        </div>
+
+        <div class="fg">
+          <label for="fTel">연락처<span class="req">*</span></label>
+          <input class="inp num" type="tel" id="fTel" name="phone" placeholder="010-0000-0000" inputmode="numeric" maxlength="13" autocomplete="tel">
+          <div class="err-msg" id="eTel">올바른 휴대폰 번호를 입력해주세요.</div>
+        </div>
+
+        <div class="fg">
+          <label for="fBizName">사업자명 (상호)<span class="req">*</span></label>
+          <input class="inp" type="text" id="fBizName" name="bizName" placeholder="예) 정책상사" autocomplete="organization">
+          <div class="err-msg" id="eBizName">사업자명을 입력해주세요.</div>
+        </div>
+
+        <div class="fg">
+          <label>업종<span class="req">*</span></label>
+          <input type="hidden" id="fIndustry" name="industry" value="">
+          <div class="chips c3" data-for="fIndustry">
+            <button type="button" class="chip" data-v="도소매업">도소매업</button>
+            <button type="button" class="chip" data-v="제조업">제조업</button>
+            <button type="button" class="chip" data-v="통신판매업">통신판매업</button>
+            <button type="button" class="chip" data-v="서비스업">서비스업</button>
+            <button type="button" class="chip" data-v="요식업">요식업</button>
+            <button type="button" class="chip" data-v="정보통신·IT">정보통신·IT</button>
+            <button type="button" class="chip" data-v="건설업">건설업</button>
+            <button type="button" class="chip" data-v="운수업">운수업</button>
+            <button type="button" class="chip" data-v="기타">기타</button>
+          </div>
+          <div class="err-msg" id="eIndustry">업종을 선택해주세요.</div>
+        </div>
+
+        <div class="fg">
+          <label>지역<span class="req">*</span></label>
+          <input type="hidden" id="fRegion" name="region" value="">
+          <div class="chips c4" data-for="fRegion">
+            <button type="button" class="chip" data-v="서울">서울</button>
+            <button type="button" class="chip" data-v="경기">경기</button>
+            <button type="button" class="chip" data-v="인천">인천</button>
+            <button type="button" class="chip" data-v="부산">부산</button>
+            <button type="button" class="chip" data-v="대구">대구</button>
+            <button type="button" class="chip" data-v="광주">광주</button>
+            <button type="button" class="chip" data-v="대전">대전</button>
+            <button type="button" class="chip" data-v="울산">울산</button>
+            <button type="button" class="chip" data-v="세종">세종</button>
+            <button type="button" class="chip" data-v="강원">강원</button>
+            <button type="button" class="chip" data-v="충북">충북</button>
+            <button type="button" class="chip" data-v="충남">충남</button>
+            <button type="button" class="chip" data-v="전북">전북</button>
+            <button type="button" class="chip" data-v="전남">전남</button>
+            <button type="button" class="chip" data-v="경북">경북</button>
+            <button type="button" class="chip" data-v="경남">경남</button>
+            <button type="button" class="chip" data-v="제주">제주</button>
+          </div>
+          <div class="err-msg" id="eRegion">지역을 선택해주세요.</div>
+        </div>
+
+        <div class="fg">
+          <label>연 매출<span class="req">*</span></label>
+          <input type="hidden" id="fSales" name="sales" value="">
+          <div class="chips c2" data-for="fSales">
+            <button type="button" class="chip" data-v="3천만원 미만">3천만원 미만</button>
+            <button type="button" class="chip" data-v="3천만원 ~ 1억원">3천만원 ~ 1억원</button>
+            <button type="button" class="chip" data-v="1억원 ~ 3억원">1억원 ~ 3억원</button>
+            <button type="button" class="chip" data-v="3억원 ~ 5억원">3억원 ~ 5억원</button>
+            <button type="button" class="chip" data-v="5억원 ~ 10억원">5억원 ~ 10억원</button>
+            <button type="button" class="chip" data-v="10억원 ~ 20억원">10억원 ~ 20억원</button>
+            <button type="button" class="chip" data-v="20억원 ~ 30억원">20억원 ~ 30억원</button>
+            <button type="button" class="chip" data-v="30억원 ~ 50억원">30억원 ~ 50억원</button>
+            <button type="button" class="chip" data-v="50억원 이상">50억원 이상</button>
+          </div>
+          <div class="err-msg" id="eSales">연 매출을 선택해주세요.</div>
+        </div>
+
+        <!-- 동의 -->
+        <div class="agree">
+          <div class="ag-row ag-child" data-req="1" id="agPriv">
+            <span class="ag-box"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="ag-tx"><span class="tagr">[필수]</span> 개인정보 수집·이용 동의</span>
+            <button type="button" class="ag-more" data-toggle="dPriv">보기</button>
+          </div>
+          <div class="ag-detail" id="dPriv">
+            <div class="ag-detail-in">
+              <b>· 수집 항목</b> : 성명, 휴대전화번호, 사업자명, 업종, 지역, 연 매출<br>
+              <b>· 수집 목적</b> : 정책자금·기업지원사업 진단 및 상담 진행<br>
+              <b>· 보유 기간</b> : 수집일로부터 <u>3년</u> 또는 <u>삭제 요청 시까지</u><br>
+              <b>· 거부 권리</b> : 동의를 거부하실 수 있으나, 이 경우 상담 신청이 제한됩니다.<br>
+              <button type="button" class="ag-doclink" data-doc="privacy">개인정보처리방침 전문 보기 ›</button>
+            </div>
+          </div>
+
+          <div class="err-msg" id="eAgree" style="margin-left:2px;">필수 항목에 동의해주세요.</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submitBtn">
+          무료 자금진단 신청하기 <span class="btn-arrow">›</span>
+        </button>
+
+        <div class="send-err" id="eSend">
+          <b>접수에 실패했습니다.</b><br>
+          네트워크 상태를 확인하고 다시 눌러주세요. 계속 실패하면<br>
+          <span data-biz="email"></span> 로 연락 주세요.
+        </div>
+      </form>
+
+      <!-- 제출 완료 -->
+      <div class="done" id="doneView">
+        <div class="done-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        </div>
+        <h3>신청이 접수되었습니다</h3>
+        <p>담당 컨설턴트가 확인 후<br>영업일 기준 1일 이내에 연락드리겠습니다.</p>
+        <div class="sum" id="doneSum"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ⑫ 푸터 ══════════ -->
+  <footer class="footer">
+    <div class="disc">
+      본 서비스는 정책자금 신청을 돕는 컨설팅 서비스이며,<br>
+      실제 수령 여부는 심사 기관의 결정에 따릅니다.<br>
+      정부·공공기관이 운영하는 사이트가 아닙니다.
+    </div>
+
+    <div class="biz">
+      <p>회사명 : <span data-biz="company"></span> &nbsp;|&nbsp; 대표자 : <span data-biz="ceo"></span></p>
+      <p>주소지 : <span data-biz="address"></span></p>
+      <p>사업자등록번호 : <span data-biz="bizNo"></span> &nbsp;|&nbsp; 이메일 : <span data-biz="email"></span></p>
+    </div>
+
+    <div class="links">
+      <button type="button" class="flink" data-doc="terms" data-track="link_terms">이용약관</button>
+      <button type="button" class="flink strong" data-doc="privacy" data-track="link_privacy">개인정보처리방침</button>
+    </div>
+
+    <div class="cr">Copyright &copy; <span data-biz="company"></span>. All rights reserved.</div>
+  </footer>
+</div>
+
+<!-- ══════════ 이용약관 / 개인정보처리방침 모달 ══════════ -->
+<div class="doc" id="docTerms" role="dialog" aria-modal="true" aria-labelledby="docTermsTitle">
+  <div class="doc-panel">
+    <div class="doc-head">
+      <h3 id="docTermsTitle">이용약관</h3>
+      <button type="button" class="doc-close" data-close aria-label="닫기">&times;</button>
+    </div>
+    <div class="doc-body">
+      <h4>제1조 (목적)</h4>
+      <p>본 이용약관은 <span data-biz="company"></span>(이하 “회사”)가 “사장플러스”이라는 명칭으로 운영하는 웹사이트 및 이를 통해 제공되는 정책자금·기업지원사업 상담 및 컨설팅 서비스(이하 “서비스”)의 이용조건과 운영에 관한 제반 사항을 규정함을 목적으로 합니다.</p>
+
+      <h4>제2조 (용어의 정의)</h4>
+      <p>① “이용자”란 본 약관에 따라 회사가 제공하는 서비스를 이용하는 자를 말합니다.</p>
+      <p>② “상담 신청자”란 서비스 내 신청 양식을 통해 개인정보를 제공하고 상담을 신청한 이용자를 말합니다.</p>
+      <p>③ “운영자”란 서비스를 개설하여 운영하는 자를 말합니다.</p>
+
+      <h4>제3조 (약관의 게시와 개정)</h4>
+      <p>① 회사는 본 약관의 내용을 이용자가 쉽게 확인할 수 있도록 서비스 화면에 게시합니다.</p>
+      <p>② 회사는 관계 법령을 위배하지 않는 범위에서 본 약관을 개정할 수 있으며, 개정 시 적용일자 및 개정사유를 명시하여 적용일자 7일 전(이용자에게 불리한 개정의 경우 30일 전)부터 공지합니다.</p>
+      <p>③ 회사는 필요한 경우 별도의 운영정책을 공지할 수 있으며, 본 약관과 운영정책이 상충하는 경우 운영정책이 우선 적용됩니다.</p>
+
+      <h4>제4조 (이용계약의 성립)</h4>
+      <p>① 이용계약은 이용자가 본 약관의 내용에 동의하고 서비스 이용을 신청한 데 대하여 회사가 이를 승낙함으로써 성립합니다.</p>
+      <p>② 이용자는 신청 양식의 “개인정보 수집 · 이용 동의”(필수) 항목을 선택하는 것으로 본 약관 및 개인정보처리방침에 대한 동의 의사를 표시합니다.</p>
+
+      <h4>제5조 (서비스 이용 신청)</h4>
+      <p>① 이용자는 서비스 이용을 위하여 회사가 요청하는 정보(성명, 연락처, 사업자 정보 등)를 제공하여야 합니다.</p>
+      <p>② 타인의 정보를 도용하거나 허위 정보를 기재한 이용자는 서비스 이용과 관련하여 어떠한 권리도 주장할 수 없으며, 관계 법령에 따라 처벌받을 수 있습니다.</p>
+      <p>③ 회사는 다음 각 호에 해당하는 신청에 대하여 승낙을 거부하거나 사후에 이용계약을 해지할 수 있습니다.</p>
+      <ul>
+        <li>1. 허위 정보를 기재한 경우</li>
+        <li>2. 타인의 명의를 도용한 경우</li>
+        <li>3. 서비스의 정상적인 운영을 방해한 경우</li>
+        <li>4. 기타 관계 법령에 위배되는 경우</li>
+      </ul>
+
+      <h4>제6조 (개인정보의 보호)</h4>
+      <p>① 회사는 관계 법령이 정하는 바에 따라 이용자의 개인정보를 보호하기 위하여 노력하며, 개인정보의 처리에 관한 구체적 사항은 회사의 개인정보처리방침에 따릅니다.</p>
+      <p>② 회사는 이용자의 동의 없이 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 특별한 규정이 있는 경우는 예외로 합니다.</p>
+      <p>③ 이용자의 귀책사유로 인하여 노출된 정보에 대하여 회사는 책임을 지지 않습니다.</p>
+
+      <h4>제7조 (회사의 의무)</h4>
+      <p>① 회사는 이용자로부터 제기되는 의견이나 불만이 정당하다고 인정되는 경우 이를 신속하게 처리하며, 즉시 처리가 곤란한 경우에는 그 사유와 처리 일정을 이용자에게 통지합니다.</p>
+      <p>② 회사는 계속적·안정적인 서비스 제공을 위하여 설비에 장애가 발생하거나 설비가 멸실된 경우 지체 없이 이를 수리·복구합니다. 다만 천재지변, 비상사태 등 부득이한 사유가 있는 경우 서비스 운영을 일시 중단할 수 있습니다.</p>
+      <p>③ 회사는 서비스 제공과 관련하여 취득한 이용자의 정보를 본래의 목적 외로 이용하지 않습니다.</p>
+
+      <h4>제8조 (이용자의 의무)</h4>
+      <p>① 이용자는 본 약관 및 회사가 공지하는 사항, 관계 법령을 준수하여야 하며, 회사의 업무를 방해하거나 명예를 손상하는 행위를 하여서는 안 됩니다.</p>
+      <p>② 이용자는 서비스 이용 권한 및 이용계약상 지위를 회사의 명시적 동의 없이 제3자에게 양도·증여하거나 담보로 제공할 수 없습니다.</p>
+      <p>③ 이용자는 회사 및 제3자의 지적재산권을 침해하여서는 안 됩니다.</p>
+
+      <h4>제9조 (서비스 이용 시간)</h4>
+      <p>① 서비스 이용 시간은 업무상 또는 기술상 특별한 지장이 없는 한 연중무휴 1일 24시간을 원칙으로 합니다. 다만 회사는 시스템 정기점검, 증설 및 교체를 위하여 회사가 정한 날이나 시간에 서비스를 일시 중단할 수 있으며, 예정된 작업으로 인한 중단은 사전에 공지합니다.</p>
+      <p>② 회사는 다음 각 호의 경우 사전 공지 없이 서비스를 일시적 또는 영구적으로 중단할 수 있습니다.</p>
+      <ul>
+        <li>긴급한 시스템 점검, 증설, 교체, 고장 또는 오동작이 발생한 경우</li>
+        <li>국가비상사태, 정전, 천재지변 등 불가항력적 사유가 있는 경우</li>
+        <li>기간통신사업자가 전기통신 서비스를 중지한 경우</li>
+        <li>서비스 이용의 폭주 등으로 정상적인 서비스 제공에 지장이 있는 경우</li>
+      </ul>
+      <p>③ 전항에 따른 중단의 경우 회사는 사전에 이를 공지합니다. 다만 회사가 통제할 수 없는 사유로 사전 공지가 불가능한 경우에는 사후에 공지합니다.</p>
+
+      <h4>제10조 (상담 결과의 성격)</h4>
+      <p>회사는 상담 결과로 제공되는 정보가 특정 금융기관의 자금 승인 또는 지원 결정을 보장하지 않음을 명확히 고지하며, 최종 승인 여부는 해당 기관의 심사 결과에 따릅니다.</p>
+
+      <h4>제11조 (이용계약의 해지)</h4>
+      <p>① 이용자는 언제든지 회사에 서면, 전자우편 등의 방법으로 이용계약의 해지 및 개인정보의 삭제를 요청할 수 있으며, 회사는 관계 법령에 따라 지체 없이 이를 처리합니다.</p>
+      <p>② 회사는 이용자가 제5조 제3항 또는 제12조 각 호에 해당하는 행위를 한 경우 사전 통지 후 이용계약을 해지할 수 있습니다. 다만 긴급한 경우 사후에 통지할 수 있습니다.</p>
+
+      <h4>제12조 (서비스 이용의 제한)</h4>
+      <p>이용자는 다음 각 호의 행위를 하여서는 안 되며, 이에 해당하는 경우 회사는 서비스 이용을 제한하거나 이용계약을 해지할 수 있습니다.</p>
+      <p>① 신청 시 또는 정보 변경 시 허위 내용을 등록하는 행위</p>
+      <p>② 타인의 서비스 이용을 방해하거나 정보를 도용하는 행위</p>
+      <p>③ 회사의 운영진, 임직원 또는 관계자를 사칭하는 행위</p>
+      <p>④ 회사 또는 제3자의 인격권·지적재산권을 침해하거나 업무를 방해하는 행위</p>
+      <p>⑤ 다른 이용자의 개인정보를 동의 없이 수집·저장·공개하는 행위</p>
+      <p>⑥ 범죄와 결부된다고 객관적으로 판단되는 행위</p>
+      <p>⑦ 기타 관계 법령에 위배되는 행위</p>
+
+      <h4>제13조 (게시물의 관리 및 저작권)</h4>
+      <p>① 서비스 내에 이용자가 게시물을 등록할 수 있는 기능이 제공되는 경우, 게시물에 대한 책임은 게시자 본인에게 있습니다.</p>
+      <p>② 회사는 게시물이 제12조 각 호에 해당하거나 공공기관의 시정 요구가 있는 경우 사전 통지 없이 해당 게시물을 삭제하거나 게시를 중단할 수 있습니다.</p>
+      <p>③ 이용자가 게시한 게시물의 저작권은 게시한 이용자에게 귀속되며, 회사는 게시자의 동의 없이 이를 상업적으로 이용하지 않습니다. 다만 서비스 내 게재권은 회사가 보유합니다.</p>
+      <p>④ 회사가 서비스에 게시한 콘텐츠(문구, 이미지, 디자인 등)의 저작권은 회사 또는 정당한 권리자에게 귀속되며, 이용자는 이를 무단으로 복제·배포·전송할 수 없습니다.</p>
+
+      <h4>제14조 (손해배상)</h4>
+      <p>① 이용자가 본 약관을 위반하여 회사에 손해를 입힌 경우, 이용자는 그 손해를 배상할 책임이 있습니다.</p>
+      <p>② 회사의 고의 또는 중대한 과실 없이 발생한 손해에 대하여 회사는 배상 책임을 지지 않습니다.</p>
+
+      <h4>제15조 (면책)</h4>
+      <p>① 회사는 천재지변, 전시·사변, 국가비상사태 등 불가항력으로 인하여 서비스를 제공할 수 없는 경우 책임이 면제됩니다.</p>
+      <p>② 회사는 기간통신사업자가 제공하는 전기통신 서비스의 장애 또는 플랫폼 사업자의 시스템 장애로 인한 손해에 대하여 회사의 귀책사유가 없는 한 책임을 지지 않습니다.</p>
+      <p>③ 회사는 이용자의 귀책사유로 인한 서비스 이용 장애에 대하여 책임을 지지 않습니다.</p>
+      <p>④ 회사는 이용자가 서비스를 통하여 기대하는 수익을 얻지 못하였거나 서비스 자료의 취사선택·이용으로 발생한 손해에 대하여 책임을 지지 않습니다.</p>
+      <p>⑤ 회사는 이용자 상호 간 또는 이용자와 제3자 간에 서비스를 매개로 발생한 분쟁에 대하여 회사의 귀책사유가 없는 한 책임을 지지 않습니다.</p>
+      <p>⑥ 회사는 설비의 관리·점검·보수·교체 또는 소프트웨어 운용 과정에서 고의 또는 중대한 과실 없이 발생한 시스템 장애, 제3자의 공격, 대응 방법이 개발되지 아니한 컴퓨터 바이러스의 유포 등 회사가 통제할 수 없는 불가항력적 사유로 인한 손해에 대하여 책임을 지지 않습니다.</p>
+
+      <h4>제16조 (분쟁의 해결 및 관할)</h4>
+      <p>① 회사와 이용자 간 발생한 분쟁은 상호 협의하여 해결함을 원칙으로 합니다.</p>
+      <p>② 협의가 이루어지지 않는 경우, 소송은 민사소송법에 따른 관할법원에 제기합니다.</p>
+      <p>③ 회사와 이용자 간 제기된 소송에는 대한민국 법을 적용합니다.</p>
+
+      <h4>부칙</h4>
+      <p>본 약관은 <span data-biz="effectiveDate"></span>부터 시행합니다.</p>
+
+      <div class="foot-note">본 서비스는 정책자금 신청을 돕는 컨설팅 서비스이며, 실제 수령 여부는 심사 기관의 결정에 따릅니다.</div>
+    </div>
+  </div>
+</div>
+
+<div class="doc" id="docPrivacy" role="dialog" aria-modal="true" aria-labelledby="docPrivacyTitle">
+  <div class="doc-panel">
+    <div class="doc-head">
+      <h3 id="docPrivacyTitle">개인정보처리방침</h3>
+      <button type="button" class="doc-close" data-close aria-label="닫기">&times;</button>
+    </div>
+    <div class="doc-body">
+      <p><span data-biz="company"></span>(이하 “회사”)는 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.</p>
+
+      <h4>제1조 (개인정보의 처리목적)</h4>
+      <p>회사는 다음의 목적을 위하여 개인정보를 처리합니다. 처리하고 있는 개인정보는 다음의 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
+      <h5>1. 상담 신청 접수 및 처리</h5>
+      <p>상담 신청 의사 확인, 신청자 식별, 정책자금·기업지원사업 진단 및 상담 진행, 진단 결과 안내, 각종 고지·통지, 고충 처리</p>
+      <h5>2. 서비스 제공 및 계약의 이행</h5>
+      <p>컨설팅 서비스 제공, 계약 체결 및 이행, 맞춤형 정보 제공</p>
+      <h5>3. 고충 처리</h5>
+      <p>민원인의 신원 확인, 민원사항 확인, 사실조사를 위한 연락·통지, 처리 결과 통보</p>
+
+      <h4>제2조 (처리하는 개인정보의 항목)</h4>
+      <p>회사는 서비스 제공을 위하여 최소한의 범위에서 다음의 개인정보 항목을 처리합니다.</p>
+      <div class="box">
+        <b>1. 상담 신청 시 (필수)</b><br>성명, 휴대전화번호, 사업자명, 업종, 지역, 연 매출<br><br>
+        <b>2. 자동 생성·수집되는 정보</b><br>접속 IP 주소, 쿠키, 서비스 이용기록, 접속 로그, 기기정보, 브라우저 정보
+      </div>
+      <p>※ 회사는 상담 진행 과정에서 추가 정보(사업자등록번호, 재무·신용 관련 자료 등)가 필요한 경우, 정보주체에게 별도로 고지하고 동의를 받은 후 수집합니다.</p>
+
+      <h4>제3조 (개인정보의 처리 및 보유기간)</h4>
+      <p>① 회사는 법령에 따른 개인정보 보유·이용 기간 또는 정보주체로부터 개인정보를 수집 시에 동의받은 보유·이용 기간 내에서 개인정보를 처리·보유합니다.</p>
+      <p>② 각각의 개인정보 처리 및 보유 기간은 다음과 같습니다.</p>
+      <h5>1. 상담 신청 접수 및 처리 : 수집일로부터 3년 또는 정보주체의 삭제 요청 시까지</h5>
+      <p>다만 다음의 사유에 해당하는 경우에는 해당 사유 종료 시까지 보관합니다.</p>
+      <ul>
+        <li>1) 관계 법령 위반에 따른 수사·조사 등이 진행 중인 경우 : 해당 수사·조사 종료 시까지</li>
+        <li>2) 서비스 이용에 따른 채권·채무관계가 잔존하는 경우 : 해당 채권·채무 관계 정산 시까지</li>
+      </ul>
+      <h5>2. 서비스 제공 및 계약의 이행 : 서비스 공급 완료 및 요금 정산 완료 시까지</h5>
+      <p>다만 다음의 사유에 해당하는 경우에는 해당 기간 종료 시까지 보관합니다.</p>
+      <p>1) 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 기록</p>
+      <ul>
+        <li>표시·광고에 관한 기록 : 6개월</li>
+        <li>계약 또는 청약철회, 대금결제, 재화 등의 공급에 관한 기록 : 5년</li>
+        <li>소비자 불만 또는 분쟁 처리에 관한 기록 : 3년</li>
+      </ul>
+      <p>2) 「통신비밀보호법」 제15조의2 및 같은 법 시행령 제41조에 따른 통신사실확인자료</p>
+      <ul>
+        <li>컴퓨터통신·인터넷 로그 기록자료, 접속지 추적자료 : 3개월</li>
+      </ul>
+
+      <h4>제4조 (개인정보의 제3자 제공)</h4>
+      <p>회사는 정보주체의 개인정보를 제1조에서 명시한 범위 내에서 회사만 이용하며, 제3자에게 제공하거나 판매하지 않습니다. 다만 정보주체가 사전에 별도로 동의한 경우 또는 법률에 특별한 규정이 있는 등 「개인정보 보호법」 제17조 및 제18조에 해당하는 경우는 예외로 합니다.</p>
+
+      <h4>제5조 (개인정보 처리업무의 위탁)</h4>
+      <p>① 회사는 원활한 개인정보 업무처리를 위하여 다음과 같이 개인정보 처리업무를 위탁하고 있습니다.</p>
+      <div class="box">
+        <b>1. 홈페이지 호스팅 및 시스템 운영</b><br>
+        · 수탁자 : <span data-biz="hosting"></span><br>
+        · 위탁업무 내용 : 웹사이트 호스팅 서비스의 시스템 제공, 데이터 보관<br><br>
+        <b>2. 메시지 발송</b><br>
+        · 수탁자 : 솔라피 주식회사<br>
+        · 위탁업무 내용 : 상담 접수 안내 알림톡 발송<br><br>
+        <b>3. 메시지 전송</b><br>
+        · 수탁자 : 주식회사 카카오<br>
+        · 위탁업무 내용 : 알림톡(카카오톡 메시지) 전송<br><br>
+        <b>4. 신청 내역 저장</b><br>
+        · 수탁자 : Google LLC<br>
+        · 위탁업무 내용 : 상담 신청 데이터의 저장 및 처리 (Google Sheets)
+      </div>
+      <p>② 회사는 위탁계약 체결 시 「개인정보 보호법」 제26조에 따라 위탁업무 수행목적 외 개인정보 처리 금지, 기술적·관리적 보호조치, 재위탁 제한, 수탁자에 대한 관리·감독, 손해배상 등 책임에 관한 사항을 계약서 등 문서에 명시하고, 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.</p>
+      <p>③ 위탁업무의 내용이나 수탁자가 변경될 경우에는 지체 없이 본 개인정보처리방침을 통하여 공개합니다.</p>
+
+      <h4>제5조의2 (개인정보의 국외 이전)</h4>
+      <p>회사는 상담 신청 내역의 보관·관리를 위하여 아래와 같이 개인정보를 국외로 이전합니다. 정보주체는 국외 이전을 거부할 수 있으며, 거부하시는 경우 이메일(<span data-biz="email"></span>)을 통한 상담 신청을 이용하실 수 있습니다.</p>
+      <div class="box">
+        · 이전받는 자 : Google LLC<br>
+        · 이전되는 국가 : 미국<br>
+        · 이전 일시 및 방법 : 상담 신청 접수 시점에 정보통신망을 통해 전송<br>
+        · 이전 항목 : 성명, 휴대전화번호, 사업자명, 업종, 지역, 연 매출, 접수 일시<br>
+        · 이전 목적 : 상담 신청 내역의 보관 및 관리 (Google Sheets)<br>
+        · 보유·이용 기간 : 수집일로부터 3년 또는 삭제 요청 시까지<br><br>
+        · 이전받는 자 : GitHub, Inc.<br>
+        · 이전되는 국가 : 미국<br>
+        · 이전 일시 및 방법 : 사이트 접속 시 정보통신망을 통해 전송<br>
+        · 이전 항목 : 접속 IP 주소, 기기 및 브라우저 정보<br>
+        · 이전 목적 : 웹사이트 호스팅<br>
+        · 보유·이용 기간 : 위탁계약 종료 시까지
+      </div>
+
+      <h4>제6조 (정보주체와 법정대리인의 권리·의무 및 행사방법)</h4>
+      <p>① 정보주체는 회사에 대해 언제든지 다음 각 호의 권리를 행사할 수 있습니다.</p>
+      <ul>
+        <li>1. 개인정보 열람 요구</li>
+        <li>2. 오류 등이 있을 경우 정정 요구</li>
+        <li>3. 삭제 요구</li>
+        <li>4. 처리정지 요구</li>
+      </ul>
+      <p>② 제1항에 따른 권리 행사는 서면, 전자우편 등을 통하여 하실 수 있으며, 회사는 이에 대해 10일 이내에 조치합니다.</p>
+      <p>③ 정보주체가 개인정보의 오류 등에 대한 정정 또는 삭제를 요구한 경우, 회사는 정정 또는 삭제를 완료할 때까지 해당 개인정보를 이용하거나 제공하지 않습니다.</p>
+      <p>④ 제1항에 따른 권리 행사는 정보주체의 법정대리인이나 위임을 받은 자 등 대리인을 통하여 하실 수 있습니다. 이 경우 「개인정보 보호법 시행규칙」 별지 서식에 따른 위임장을 제출하셔야 합니다.</p>
+      <p>⑤ 회사는 정보주체의 요구가 법령에 따라 제한되는 경우 그 사유를 지체 없이 통지하며, 정보주체는 이에 대하여 이의를 제기할 수 있습니다.</p>
+
+      <h4>제7조 (만 14세 미만 아동의 개인정보)</h4>
+      <p>회사는 사업자를 대상으로 서비스를 제공하며, 만 14세 미만 아동의 개인정보를 수집하지 않습니다. 만 14세 미만 아동의 개인정보가 수집된 사실을 확인한 경우 회사는 지체 없이 해당 정보를 파기합니다.</p>
+
+      <h4>제8조 (개인정보의 파기)</h4>
+      <p>① 회사는 개인정보 보유기간의 경과, 처리목적 달성 등 개인정보가 불필요하게 되었을 때에는 지체 없이 해당 개인정보를 파기합니다.</p>
+      <p>② 정보주체로부터 동의받은 보유기간이 경과하거나 처리목적이 달성되었음에도 다른 법령에 따라 개인정보를 계속 보존하여야 하는 경우에는, 해당 개인정보를 별도의 데이터베이스로 옮기거나 보관장소를 달리하여 보존합니다.</p>
+      <p>③ 개인정보 파기의 절차 및 방법은 다음과 같습니다.</p>
+      <ul>
+        <li>1. 파기 절차 : 회사는 파기 사유가 발생한 개인정보를 선정하고, 개인정보 보호책임자의 승인을 받아 파기합니다.</li>
+        <li>2. 파기 방법 : 전자적 파일 형태로 기록·저장된 개인정보는 기록을 재생할 수 없도록 파기하며, 종이 문서에 기록·저장된 개인정보는 분쇄하거나 소각하여 파기합니다.</li>
+      </ul>
+
+      <h4>제9조 (개인정보의 안전성 확보조치)</h4>
+      <p>회사는 개인정보의 안전성 확보를 위하여 다음과 같은 조치를 하고 있습니다.</p>
+      <ul>
+        <li>1. 관리적 조치 : 내부관리계획 수립 및 시행, 개인정보 취급자 최소화 및 정기적 교육</li>
+        <li>2. 기술적 조치 : 개인정보처리시스템의 접근권한 관리, 접근통제시스템 설치, 고유식별정보 등의 암호화, 보안프로그램 설치 및 갱신, 접속기록의 보관 및 위·변조 방지</li>
+        <li>3. 물리적 조치 : 전산실 및 자료보관실 등에 대한 접근통제</li>
+      </ul>
+
+      <h4>제10조 (개인정보 자동 수집 장치의 설치·운영 및 거부에 관한 사항)</h4>
+      <p>① 회사는 이용자에게 개별적인 맞춤 서비스를 제공하기 위해 이용정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’를 사용할 수 있습니다.</p>
+      <p>② 쿠키는 웹사이트를 운영하는 데 이용되는 서버가 이용자의 브라우저에 보내는 소량의 정보로서 이용자의 PC 또는 모바일 기기에 저장됩니다.</p>
+      <p>③ 정보주체는 웹 브라우저 옵션 설정을 통해 쿠키 허용·차단을 설정할 수 있습니다. 다만 쿠키 저장을 거부할 경우 맞춤형 서비스 이용에 어려움이 발생할 수 있습니다.</p>
+      <div class="box">
+        <b>▶ 웹 브라우저에서 쿠키 허용/차단</b><br>
+        · 크롬(Chrome) : 설정 &gt; 개인정보 보호 및 보안 &gt; 인터넷 사용기록 삭제<br>
+        · 엣지(Edge) : 설정 &gt; 쿠키 및 사이트 권한 &gt; 쿠키 및 사이트 데이터 관리 및 삭제<br><br>
+        <b>▶ 모바일 브라우저에서 쿠키 허용/차단</b><br>
+        · 크롬(Chrome) : 설정 &gt; 개인정보 보호 및 보안 &gt; 인터넷 사용기록 삭제<br>
+        · 사파리(Safari) : 기기 설정 &gt; 사파리 &gt; 고급 &gt; 모든 쿠키 차단<br>
+        · 삼성 인터넷 : 설정 &gt; 인터넷 사용 기록 &gt; 인터넷 사용 기록 삭제
+      </div>
+      <p>④ 회사는 서비스 이용 과정에서 방문 및 이용형태 등을 분석하여 이용자에게 최적화된 정보를 제공하기 위해 위 정보를 수집·이용할 수 있습니다.</p>
+
+      <p>⑤ 회사는 광고 성과 측정과 맞춤형 광고를 위하여 아래와 같은 광고·분석 도구를 사용할 수 있으며, 이 과정에서 방문·이용 기록과 광고 식별자 등 행태정보가 해당 사업자에게 전송될 수 있습니다. 신청 양식에 입력하신 성명, 연락처 등은 이 도구로 전송하지 않습니다.</p>
+      <div class="box">
+        · 도구 및 사업자 : <span id="pixelVendors"></span><br>
+        · 수집 항목 : 방문 페이지, 버튼 클릭, 신청 완료 여부, 쿠키·광고 식별자, 브라우저·기기 정보<br>
+        · 거부 방법 : 위 브라우저 쿠키 차단 또는 휴대전화의 광고 추적 제한 설정
+      </div>
+
+      <h4>제11조 (광고성 정보의 전송)</h4>
+      <p>회사는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제50조에 따라, 영리목적의 광고성 정보를 전송하는 경우 사전에 별도의 수신 동의를 받습니다. 상담 신청에 따른 결과 안내 등 계약 이행에 관한 정보성 안내는 광고성 정보에 해당하지 않습니다. 수신 동의를 하신 정보주체는 언제든지 수신 거부(수신 동의 철회) 의사를 표시할 수 있습니다.</p>
+
+      <h4>제12조 (자동화된 결정에 관한 사항)</h4>
+      <p>회사는 현재 정보주체의 권리 또는 의무에 중대한 영향을 미치는 완전히 자동화된 결정을 수행하지 않습니다. 향후 자동화된 진단·심사 시스템을 도입하는 경우, 「개인정보 보호법」 제37조의2에 따라 그 기준과 절차를 사전에 공개하고 정보주체의 거부·설명 요구권을 보장합니다.</p>
+
+      <h4>제13조 (개인정보 보호책임자)</h4>
+      <p>① 회사는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 개인정보 처리와 관련한 정보주체의 불만 처리 및 피해구제 등을 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+      <div class="box">
+        <b>▶ 개인정보 보호책임자</b><br>
+        성명 : <span data-biz="privacyOfficer"></span> &nbsp;/&nbsp; 직책 : <span data-biz="privacyOfficerRole"></span><br>
+        이메일 : <span data-biz="email"></span>
+      </div>
+      <p>② 정보주체는 회사의 서비스를 이용하면서 발생한 모든 개인정보 보호 관련 문의, 불만 처리, 피해구제 등에 관한 사항을 개인정보 보호책임자에게 문의하실 수 있으며, 회사는 지체 없이 답변 및 처리해 드립니다.</p>
+
+      <h4>제14조 (개인정보 열람청구)</h4>
+      <p>정보주체는 「개인정보 보호법」 제35조에 따른 개인정보의 열람 청구를 아래로 하실 수 있습니다. 회사는 열람 청구가 신속하게 처리되도록 노력합니다.</p>
+      <div class="box">
+        <b>▶ 개인정보 열람청구 접수·처리</b><br>
+        성명 : <span data-biz="privacyOfficer"></span> &nbsp;/&nbsp; 직책 : <span data-biz="privacyOfficerRole"></span><br>
+        이메일 : <span data-biz="email"></span>
+      </div>
+
+      <h4>제15조 (권익침해 구제방법)</h4>
+      <p>정보주체는 아래 기관에 개인정보 침해에 대한 피해구제, 상담 등을 문의하실 수 있습니다.</p>
+      <ul>
+        <li>1. 개인정보 분쟁조정위원회 : (국번없이) 1833-6972 (www.kopico.go.kr)</li>
+        <li>2. 개인정보침해신고센터 : (국번없이) 118 (privacy.kisa.or.kr)</li>
+        <li>3. 대검찰청 : (국번없이) 1301 (www.spo.go.kr)</li>
+        <li>4. 경찰청 : (국번없이) 182 (ecrm.police.go.kr/minwon/main)</li>
+      </ul>
+
+      <h4>제16조 (개인정보처리방침의 시행 및 변경)</h4>
+      <p>본 개인정보처리방침은 <span data-biz="effectiveDate"></span>부터 적용됩니다. 법령·정책 또는 보안기술의 변경에 따라 내용의 추가·삭제 및 수정이 있을 경우에는 변경사항의 시행일 7일 전부터 본 방침을 통하여 공지합니다.</p>
+
+      <div class="foot-note">본 서비스는 정책자금 신청을 돕는 컨설팅 서비스이며, 실제 수령 여부는 심사 기관의 결정에 따릅니다.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 하단 고정 CTA ══════════ -->
+<div class="fixbar">
+  <div class="fixbar-in">
+    <a class="btn btn-primary btn-main" href="#apply" data-track="cta_fixbar">
+      무료 자금진단 신청
+    </a>
+  </div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ============================================================
+   0. 전환 추적 훅  ── GA4 / Meta Pixel / 카카오 픽셀 연결 지점
+   ============================================================ */
+var SP = window.SP;
+
+/* 화면 조작 (버튼 클릭, 스크롤 등) */
+function track(name, params){
+  params = params || {};
+  try{
+    if(window.gtag) gtag('event', name, params);
+    if(window.fbq)  fbq('trackCustom', name, params);
+  }catch(e){}
+  if(window.console && window.__DEBUG_TRACK) console.log('[track]', name, params);
+}
+/* 신청 완료 — 광고가 최적화 기준으로 쓰는 전환입니다.
+   접수가 실제로 성공했을 때만 부르며, 이름·연락처는 보내지 않습니다. */
+function trackLead(id){
+  try{
+    if(window.fbq) fbq('track', 'Lead', {}, { eventID: id });
+    if(window.gtag){
+      if(SP.PIXEL.ga4) gtag('event', 'generate_lead', { send_to: SP.PIXEL.ga4 });
+      if(SP.PIXEL.googleAdsLead) gtag('event', 'conversion', { send_to: SP.PIXEL.googleAdsLead, transaction_id: id });
+    }
+    if(window.kakaoPixel && SP.PIXEL.kakao) kakaoPixel(SP.PIXEL.kakao).participation();
+  }catch(e){}
+}
+
+/* 사업자 정보 채우기 */
+var BIZ_LABEL = { company:'회사명', ceo:'대표자', address:'주소', bizNo:'사업자등록번호', email:'이메일',
+  privacyOfficer:'보호책임자', privacyOfficerRole:'직책', hosting:'호스팅 회사', effectiveDate:'시행일' };
+document.querySelectorAll('[data-biz]').forEach(function(el){
+  var k = el.getAttribute('data-biz'), v = SP.BIZ[k];
+  el.textContent = v || '[' + BIZ_LABEL[k] + ' 입력]';
+  el.classList.toggle('todo', !v);
+});
+(function(){
+  var P = SP.PIXEL, v = [];
+  if(P.meta) v.push('메타 픽셀 (Meta Platforms, Inc.)');
+  if(P.ga4 || P.googleAds) v.push('구글 애널리틱스·구글애즈 (Google LLC)');
+  if(P.kakao) v.push('카카오 픽셀 (주식회사 카카오)');
+  document.getElementById('pixelVendors').textContent = v.join(', ') || '현재 사용하지 않음';
+})();
+
+/* 빈 설정이 있으면 접수를 막습니다 */
+function missingSettings(){
+  var m = Object.keys(SP.BIZ).filter(function(k){ return !SP.BIZ[k]; });
+  if(!SP.LEAD.endpoint) m.push('endpoint');
+  if(!SP.LEAD.route) m.push('route');
+  return m;
+}
+document.addEventListener('click', function(e){
+  var el = e.target.closest('[data-track]');
+  if(el) track(el.getAttribute('data-track'));
+});
+
+/* ============================================================
+   1. 금액 포맷터
+   ============================================================ */
+function fmt(won){
+  var man = won / 10000;
+  if(man >= 10000){
+    var eok = Math.floor(man / 10000);
+    var rest = Math.round(man % 10000);
+    return rest ? eok + '억 ' + rest.toLocaleString() + '만원' : eok + '억원';
+  }
+  if(man >= 100)  return Math.round(man).toLocaleString() + '만원';
+  if(man >= 10)   return (Math.round(man * 10) / 10).toLocaleString() + '만원';
+  return (Math.round(man * 10) / 10).toLocaleString() + '만원';
+}
+
+/* ============================================================
+   2. 계산기
+   ============================================================ */
+/* 비교 기준은 '이자만'으로 고정 (사용자 변경 불가) */
+var state = {
+  amount: 100000000,  // 원 단위 (기본 1억)
+  r2f: 15,            // 2금융 금리 %
+  rPf: 3              // 정책자금 금리 %
+};
+
+var $ = function(id){ return document.getElementById(id); };
+
+var amtRange = $('amtRange'), amtLabel = $('amtLabel');
+
+// 이자만 (월)
+function interestOnly(P, rate){ return P * (rate / 100) / 12; }
+
+function calc(){
+  var P = state.amount;
+  var m2  = interestOnly(P, state.r2f);
+  var mPf = interestOnly(P, state.rPf);
+  var diff = m2 - mPf;
+
+  // 금액 라벨
+  amtLabel.textContent = fmt(P);
+
+  // 바
+  $('lbl2f').textContent = '연 ' + state.r2f + '%';
+  $('lblPf').textContent = '연 ' + state.rPf + '%';
+  $('val2f').textContent = fmt(m2);
+  $('valPf').textContent = fmt(mPf);
+  $('bar2f').style.width = '100%';
+  $('barPf').style.width = Math.max(4, (mPf / m2) * 100) + '%';
+
+  // 절감액
+  $('saveMonth').innerHTML  = fmt(diff) + '<small>절약</small>';
+  $('saveMonth2').textContent = fmt(diff);
+  $('saveYear').textContent   = fmt(diff * 12);
+  $('saveWeek').textContent   = fmt(diff * 12 / 52);
+
+  // 임팩트 문장 — 모바일에서 어색한 줄바꿈이 없도록 줄을 직접 끊습니다.
+  $('punchLine').innerHTML =
+    '매주 <span class="n num">' + fmt(diff * 12 / 52) + '</span>,<br>' +
+    '하루 <span class="n num">' + fmt(diff * 12 / 365) + '</span>을<br>' +
+    '이자로 버리고 있습니다.';
+}
+
+// 슬라이더 트랙 채우기
+function paintRange(el){
+  var min = +el.min, max = +el.max, v = +el.value;
+  el.style.setProperty('--p', ((v - min) / (max - min) * 100) + '%');
+}
+
+amtRange.addEventListener('input', function(){
+  state.amount = +this.value * 10000;   // 만원 → 원
+  paintRange(this);
+  syncPreset();
+  calc();
+});
+
+// 프리셋
+var presetBtns = document.querySelectorAll('#presets .preset');
+function syncPreset(){
+  var man = state.amount / 10000;
+  presetBtns.forEach(function(b){ b.classList.toggle('on', +b.dataset.v === man); });
+}
+presetBtns.forEach(function(b){
+  b.addEventListener('click', function(){
+    state.amount = +this.dataset.v * 10000;
+    amtRange.value = this.dataset.v;
+    paintRange(amtRange);
+    syncPreset();
+    calc();
+    track('calc_preset', { amount: state.amount });
+  });
+});
+
+// 금리 조절
+$('r2f').addEventListener('input', function(){
+  state.r2f = +this.value; $('r2fVal').textContent = state.r2f + '%';
+  paintRange(this); calc();
+});
+$('rPf').addEventListener('input', function(){
+  state.rPf = +this.value; $('rPfVal').textContent = state.rPf + '%';
+  paintRange(this); calc();
+});
+
+[amtRange, $('r2f'), $('rPf')].forEach(paintRange);
+calc();
+
+/* ============================================================
+   3. 자가진단
+   ============================================================ */
+var diagBox = $('diagBox');
+document.querySelectorAll('.diag-item').forEach(function(item){
+  item.addEventListener('click', function(){
+    this.classList.toggle('on');
+    renderDiag();
+  });
+});
+
+function renderDiag(){
+  var on = document.querySelectorAll('.diag-item.on');
+  var hasNeg  = !!document.querySelector('.diag-item.neg.on');
+  var hasPos  = !!document.querySelector('.diag-item.pos.on');
+  var hasSwap = !!document.querySelector('.diag-item.swap.on');
+
+  if(on.length === 0){
+    diagBox.className = 'rbox wait';
+    diagBox.innerHTML =
+      '<div class="ico">👆</div>' +
+      '<div class="h">해당 항목을 선택해주세요</div>' +
+      '<div class="p">선택하시면 신청 가능 여부를<br>바로 알려드립니다.</div>';
+    return;
+  }
+
+  if(hasNeg){
+    diagBox.className = 'rbox no';
+    diagBox.innerHTML =
+      '<div class="ico">⚠️</div>' +
+      '<div class="h">지금은 신청이 어렵습니다</div>' +
+      '<div class="p">국세 체납 또는 대출·카드대금 연체가 있는 경우<br>정책자금 신청이 제한됩니다.<br><br>' +
+      '<b>체납·연체를 먼저 정리하시면 신청이 가능해집니다.</b><br>정리 방법과 이후 절차는 무료로 상담해 드립니다.</div>' +
+      '<a class="btn btn-dark" href="#apply" data-track="cta_diag_no">정상화 후 절차 상담받기</a>';
+    track('diag_result', { result: 'blocked' });
+    return;
+  }
+
+  diagBox.className = 'rbox ok';
+  diagBox.innerHTML =
+    '<div class="ico">✅</div>' +
+    '<div class="h">신청 가능성이 높습니다</div>' +
+    '<div class="p">' +
+    (hasSwap
+      ? '2금융권 대출을 <b>정책자금으로 대환</b>하는 방향으로<br>진단해 드릴 수 있습니다.<br><br>'
+      : '') +
+    (hasPos
+      ? '사업자등록증을 보유하고 계시고 연체가 없다면<br>대부분의 정책자금 신청 대상에 해당합니다.'
+      : '연체 이력이 없다면 신청 대상에 해당할 수 있습니다.<br>사업자등록 여부에 따라 자금 종류가 달라집니다.') +
+    '<br><br>정확한 한도와 금리는 업종·매출·업력에 따라 달라집니다.</div>' +
+    '<a class="btn btn-primary" href="#apply" data-track="cta_diag_ok">내 예상 한도 확인하기</a>';
+  track('diag_result', { result: 'eligible' });
+}
+
+/* ============================================================
+   4. FAQ 아코디언
+   ============================================================ */
+document.querySelectorAll('.faq-item').forEach(function(item){
+  var q = item.querySelector('.faq-q');
+  var a = item.querySelector('.faq-a');
+  q.addEventListener('click', function(){
+    var open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(o){
+      o.classList.remove('open');
+      o.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!open){
+      item.classList.add('open');
+      a.style.maxHeight = a.scrollHeight + 'px';
+      track('faq_open', { q: q.textContent.trim().slice(1, 30) });
+    }
+  });
+});
+
+/* ============================================================
+   5. 후기 슬라이더 도트
+   ============================================================ */
+var rvScroll = $('rvScroll'), rvDots = $('rvDots');
+var rvPrev = $('rvPrev'), rvNext = $('rvNext');
+if(rvScroll && rvDots){
+  var cards = rvScroll.querySelectorAll('.rv-card');
+  var rvIdx = 0;
+
+  rvDots.innerHTML = '';
+  cards.forEach(function(_, i){
+    var d = document.createElement('i');
+    if(i === 0) d.className = 'on';
+    rvDots.appendChild(d);
+  });
+
+  // 카드 한 장이 차지하는 가로 폭(간격 포함)
+  function step(){
+    if(cards.length < 2) return rvScroll.clientWidth;
+    return cards[1].getBoundingClientRect().left - cards[0].getBoundingClientRect().left;
+  }
+  function clamp(i){ return Math.max(0, Math.min(i, cards.length - 1)); }
+
+  // 점 표시와 좌우 버튼 노출 상태를 인덱스만 보고 갱신
+  function paint(i){
+    rvDots.querySelectorAll('i').forEach(function(d, k){ d.classList.toggle('on', k === i); });
+    if(rvPrev) rvPrev.disabled = (i <= 0);
+    if(rvNext) rvNext.disabled = (i >= cards.length - 1);
+  }
+
+  function goTo(i, smooth){
+    rvIdx = clamp(i);
+    rvScroll.scrollTo({ left: rvIdx * step(), behavior: smooth ? 'smooth' : 'auto' });
+    paint(rvIdx);
+  }
+
+  if(rvPrev) rvPrev.addEventListener('click', function(){ goTo(rvIdx - 1, true); track('review_nav', { dir:'prev' }); });
+  if(rvNext) rvNext.addEventListener('click', function(){ goTo(rvIdx + 1, true); track('review_nav', { dir:'next' }); });
+
+  // 손가락 스와이프로 넘긴 경우에도 표시를 맞춰줌
+  var rvTick;
+  rvScroll.addEventListener('scroll', function(){
+    clearTimeout(rvTick);
+    rvTick = setTimeout(function(){
+      var s = step();
+      if(s > 0){ rvIdx = clamp(Math.round(rvScroll.scrollLeft / s)); paint(rvIdx); }
+    }, 80);
+  }, { passive:true });
+
+  window.addEventListener('resize', function(){ paint(rvIdx); }, { passive:true });
+  paint(0);
+}
+
+/* ============================================================
+   5-2. 약관 / 개인정보처리방침 모달
+   ============================================================ */
+var docMap = { terms: $('docTerms'), privacy: $('docPrivacy') };
+var lastFocus = null;
+
+function openDoc(key){
+  var el = docMap[key];
+  if(!el) return;
+  lastFocus = document.activeElement;
+  el.classList.add('on');
+  document.body.classList.add('doc-open');
+  el.querySelector('.doc-body').scrollTop = 0;
+  el.querySelector('.doc-close').focus();
+  track('doc_open', { doc: key });
+}
+function closeDoc(){
+  Object.keys(docMap).forEach(function(k){ if(docMap[k]) docMap[k].classList.remove('on'); });
+  document.body.classList.remove('doc-open');
+  if(lastFocus) lastFocus.focus();
+}
+
+document.querySelectorAll('[data-doc]').forEach(function(b){
+  b.addEventListener('click', function(){ openDoc(this.dataset.doc); });
+});
+Object.keys(docMap).forEach(function(k){
+  var el = docMap[k];
+  if(!el) return;
+  el.addEventListener('click', function(e){
+    // 배경(오버레이) 클릭 또는 닫기 버튼
+    if(e.target === el || e.target.closest('[data-close]')) closeDoc();
+  });
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') closeDoc();
+});
+
+/* ============================================================
+   6. 동의 체크박스
+   ============================================================ */
+var agChildren = document.querySelectorAll('.ag-child');
+
+agChildren.forEach(function(c){
+  c.addEventListener('click', function(e){
+    if(e.target.classList.contains('ag-more')) return;
+    c.classList.toggle('on');
+    $('eAgree').classList.remove('on');
+  });
+});
+document.querySelectorAll('.ag-more').forEach(function(b){
+  b.addEventListener('click', function(e){
+    e.stopPropagation();
+    var d = $(this.dataset.toggle);
+    var open = d.style.maxHeight && d.style.maxHeight !== '0px';
+    d.style.maxHeight = open ? null : d.scrollHeight + 'px';
+    this.textContent = open ? '보기' : '닫기';
+  });
+});
+
+/* ============================================================
+   7. 폼 — 검증 / 하이픈 / 제출
+   ============================================================ */
+
+/* 접수 주소는 파일 맨 위 설정(SP.LEAD.endpoint)에서 바꿉니다 */
+function leadEndpoint(){ return SP.LEAD.endpoint; }
+var LEAD_TIMEOUT = 12000;   // 응답이 없으면 다음 방법으로 넘어가는 시간
+
+/* URL 파라미터 (광고 클릭 식별자 gclid 등) */
+function qs(k){
+  try{ return new URLSearchParams(location.search).get(k) || ''; }
+  catch(e){ return ''; }
+}
+
+/* 접수 고유 ID — 재시도해도 시트에 두 줄이 쌓이지 않게 합니다.
+   폼을 다시 채워 새로 제출하면 새 ID 가 발급됩니다. */
+var leadId = '';
+function newLeadId(){
+  try{
+    if(window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  }catch(e){}
+  return 'ps-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+}
+
+function formBody(p){
+  var parts = [];
+  Object.keys(p).forEach(function(k){
+    parts.push(encodeURIComponent(k) + '=' + encodeURIComponent(p[k] == null ? '' : p[k]));
+  });
+  return parts.join('&');
+}
+
+/* 전송 — 응답을 읽는 요청 → 응답을 못 읽는 요청 순으로 시도합니다.
+   같은 dedupeId 로 보내므로 여러 번 도달해도 시트에는 한 줄만 남습니다.
+
+   ※ 두 번 다 실패하면 "성공"이라고 하지 않고 실패로 안내합니다.
+     숨은 폼(iframe) 전송은 통신이 끊겨도 브라우저 오류 페이지가 로드되면서
+     load 가 떠버려 성공과 구분되지 않습니다. 접수되지 않은 신청을
+     "접수 완료"로 보여주는 것이 가장 나쁘므로, fetch 가 아예 없는
+     구형 웹뷰에서만 최후 수단으로 씁니다. */
+function submitLead(p, done){
+  var body = formBody(p), finished = false;
+  function finish(ok, how){ if(!finished){ finished = true; done(ok, how); } }
+
+  /* 기기가 오프라인이면 어차피 도달하지 못하므로 바로 안내합니다 */
+  if(navigator.onLine === false){ return finish(false, 'offline'); }
+
+  /* ── 최후 수단 : fetch 가 없는 구형 웹뷰 전용 (도달 확인 불가) ── */
+  function legacyForm(){
+    try{
+      var ifr = document.createElement('iframe');
+      ifr.name = 'psSend' + Date.now() + Math.floor(Math.random() * 1000);
+      ifr.style.cssText = 'position:absolute;width:0;height:0;border:0;left:-9999px';
+      document.body.appendChild(ifr);
+
+      var f = document.createElement('form');
+      f.method = 'POST'; f.action = leadEndpoint(); f.target = ifr.name;
+      f.acceptCharset = 'UTF-8';
+      f.style.display = 'none';
+      Object.keys(p).forEach(function(k){
+        var i = document.createElement('input');
+        i.type = 'hidden'; i.name = k; i.value = p[k] == null ? '' : String(p[k]);
+        f.appendChild(i);
+      });
+      document.body.appendChild(f);
+
+      var armed = false;
+      ifr.onload = function(){
+        if(!armed) return;               /* about:blank 최초 로드는 무시 */
+        setTimeout(function(){ try{ f.remove(); ifr.remove(); }catch(e){} }, 1000);
+        finish(true, 'form');
+      };
+      setTimeout(function(){ armed = true; f.submit(); }, 0);
+      setTimeout(function(){ finish(false, 'none'); }, LEAD_TIMEOUT);
+    }catch(e){
+      finish(false, 'none');
+    }
+  }
+
+  if(!window.fetch) return legacyForm();
+
+  /* ── 2단계 : 응답을 읽지 못하는 환경 (인앱 웹뷰에 흔함) ──
+     opaque 응답이라도 promise 가 resolve 되면 서버에 도달한 것입니다. */
+  function noCors(){
+    fetch(leadEndpoint(), {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+      body: body
+    }).then(function(){ finish(true, 'no-cors'); })
+      .catch(function(){ finish(false, 'none'); });
+  }
+
+  /* ── 1단계 : 응답까지 읽어 시트 적재를 확인 ── */
+  var ctl = null, timer = null;
+  try{
+    if(window.AbortController){
+      ctl = new AbortController();
+      timer = setTimeout(function(){ try{ ctl.abort(); }catch(e){} }, LEAD_TIMEOUT);
+    }
+  }catch(e){}
+
+  var opt = {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+    body: body,
+    redirect: 'follow'
+  };
+  if(ctl) opt.signal = ctl.signal;
+
+  fetch(leadEndpoint(), opt)
+    .then(function(res){
+      if(timer) clearTimeout(timer);
+      if(!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    })
+    .then(function(txt){
+      var ok = true;
+      try{ ok = JSON.parse(txt).ok !== false; }catch(e){}   /* 본문을 못 읽어도 도달은 한 것 */
+      if(!ok){
+        /* 서버가 "실패"라고 분명히 답한 경우입니다.
+           이때 응답을 못 읽는 방식으로 다시 보내면 결과를 알 수 없어
+           "접수 완료"로 잘못 안내하게 되므로, 재시도하지 않고 실패로 처리합니다. */
+        finish(false, 'server');
+        return;
+      }
+      finish(true, 'cors');
+    })
+    .catch(function(){
+      if(timer) clearTimeout(timer);
+      noCors();                      /* 응답 자체를 못 읽은 경우에만 2단계로 */
+    });
+}
+
+/* 전송 중 버튼 상태 — 연타로 두 번 접수되는 것을 막습니다 */
+function setSending(on){
+  var b = $('submitBtn');
+  if(!b) return;
+  b.disabled = on;
+  b.classList.toggle('sending', on);
+  b.innerHTML = on ? '전송 중…'
+                   : '무료 자금진단 신청하기 <span class="btn-arrow">›</span>';
+}
+
+var fTel = $('fTel');
+fTel.addEventListener('input', function(){
+  var v = this.value.replace(/\D/g, '').slice(0, 11);
+  if(v.length < 4)       this.value = v;
+  else if(v.length < 8)  this.value = v.slice(0,3) + '-' + v.slice(3);
+  else                   this.value = v.slice(0,3) + '-' + v.slice(3,7) + '-' + v.slice(7);
+});
+
+function showErr(inputId, errId, on){
+  var i = $(inputId), e = $(errId);
+  if(i) i.classList.toggle('err', on);
+  if(e) e.classList.toggle('on', on);
+  var g = document.querySelector('.chips[data-for="' + inputId + '"]');
+  if(g) g.classList.toggle('err', on);
+}
+
+/* 칩 선택 — 값은 같은 id의 hidden input 에 담깁니다 */
+document.querySelectorAll('.chips').forEach(function(group){
+  var target = $(group.dataset.for);
+  group.addEventListener('click', function(ev){
+    var b = ev.target.closest('.chip');
+    if(!b || !group.contains(b)) return;
+    var already = b.classList.contains('on');
+    group.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('on'); });
+    if(already){                       // 다시 누르면 선택 해제
+      target.value = '';
+    }else{
+      b.classList.add('on');
+      target.value = b.dataset.v;
+      group.classList.remove('err');
+      var e = $('e' + group.dataset.for.slice(1));
+      if(e) e.classList.remove('on');
+    }
+  });
+});
+
+$('leadForm').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  if($('submitBtn') && $('submitBtn').disabled) return;   /* 전송 중 연타 방지 */
+  $('eSend').classList.remove('on');
+
+  var ok = true;
+
+  var name = $('fName').value.trim();
+  if(name.length < 2){ showErr('fName','eName',true); ok = false; } else showErr('fName','eName',false);
+
+  var tel = fTel.value.replace(/\D/g,'');
+  if(!/^01[016789]\d{7,8}$/.test(tel)){ showErr('fTel','eTel',true); ok = false; } else showErr('fTel','eTel',false);
+
+  var bizName = $('fBizName').value.trim();
+  if(bizName.length < 1){ showErr('fBizName','eBizName',true); ok = false; } else showErr('fBizName','eBizName',false);
+
+  [['fIndustry','eIndustry'],['fRegion','eRegion'],['fSales','eSales']].forEach(function(pair){
+    var bad = !$(pair[0]).value;
+    showErr(pair[0], pair[1], bad);
+    if(bad) ok = false;
+  });
+
+  var privOn = $('agPriv').classList.contains('on');
+  $('eAgree').classList.toggle('on', !privOn);
+  if(!privOn) ok = false;
+
+  if(!ok){
+    var firstErr = document.querySelector('.err-msg.on');
+    if(firstErr) firstErr.scrollIntoView({ behavior:'smooth', block:'center' });
+    track('form_error');
+    return;
+  }
+
+  var miss = missingSettings();
+  if(miss.length){
+    console.warn('[사장플러스] 설정이 비어 있어 접수하지 않았습니다:', miss.join(', '));
+    $('eSend').innerHTML = '<b>아직 접수 준비 중입니다.</b>';
+    $('eSend').classList.add('on');
+    return;
+  }
+
+  if(!leadId) leadId = newLeadId();   /* 재시도 시 같은 ID 를 유지 → 시트 중복 방지 */
+  setSending(true);
+
+  /* 구글 앱스크립트가 받는 이름 그대로 만듭니다 */
+  var payload = {
+    route:      SP.LEAD.route,
+    name:       name,                          // 이름
+    phone:      fTel.value,                    // 전화번호 (하이픈 포함)
+    bizName:    bizName,                       // 회사명
+    industry:   $('fIndustry').value,          // 업종
+    revenue:    $('fSales').value,             // 연매출  ← 시트 열 이름에 맞춤
+    region:     $('fRegion').value,            // 지역
+    agree:      'Y',                           // 필수 동의 (여기까지 왔다면 반드시 Y)
+    agreeThird: 'N',                           // 제3자 제공 없음 (자사에서만 이용)
+    agreeSale:  'N',                           // 판매·제공 불가
+    dedupeId:   leadId,                        // 재시도해도 시트에 두 줄이 되지 않게
+    gclid:      qs('gclid') || qs('wbraid') || qs('gbraid') || '',
+    referrer:   document.referrer || '',
+    pageUrl:    location.href
+  };
+
+  track('lead_submit');
+
+  submitLead(payload, function(okSent, how){
+    setSending(false);              /* 버튼 문구를 원래대로 (뒤로가기 등으로 폼이 다시 보일 때 대비) */
+    if(okSent){
+      showDone(payload);
+      trackLead(payload.dedupeId);
+      track('lead_sent', { via: how });
+    }else{
+      $('eSend').classList.add('on');
+      $('eSend').scrollIntoView({ behavior:'smooth', block:'center' });
+      track('lead_fail');
+    }
+  });
+});
+
+/* ── 완료 화면 ── */
+function showDone(p){
+  $('doneSum').innerHTML =
+    '<b>' + esc(p.name) + '</b> 님 · ' + esc(p.bizName) + '<br>' +
+    '연락처 : <b>' + esc(p.phone) + '</b><br>' +
+    '업종 : <b>' + esc(p.industry) + '</b> · 지역 : <b>' + esc(p.region) + '</b><br>' +
+    '연 매출 : <b>' + esc(p.revenue) + '</b>';
+  $('leadForm').style.display = 'none';
+  $('doneView').classList.add('on');
+  $('doneView').scrollIntoView({ behavior:'smooth', block:'center' });
+}
+function esc(s){
+  return String(s == null ? '' : s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+/* ============================================================
+   8. 스크롤 리빌
+   ============================================================ */
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold:.12, rootMargin:'0px 0px -40px 0px' });
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+}else{
+  document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+}
+
+/* ============================================================
+   9. 스크롤 깊이 추적 (전환 최적화용)
+   ============================================================ */
+var marks = { 25:false, 50:false, 75:false, 100:false };
+window.addEventListener('scroll', function(){
+  var p = (window.scrollY + window.innerHeight) / document.body.scrollHeight * 100;
+  [25,50,75,100].forEach(function(m){
+    if(!marks[m] && p >= m){ marks[m] = true; track('scroll_depth', { depth:m }); }
+  });
+}, { passive:true });
+
+})();
+</script>
+</body>
+</html>
