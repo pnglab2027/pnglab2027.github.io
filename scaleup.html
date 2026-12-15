@@ -948,7 +948,7 @@
 
      ▣ 보내는 곳은 **이미 쓰고 계신 접수기**입니다.
         대행사 랜딩(route=hanjungbon) 과 같은 웹앱에, route 만 다르게 보냅니다.
-            route=homepage  →  「DB 입력」 H열 유입경로 = 홈페이지
+            route=homepage  →  「DB 입력」 H열 유입경로 = 홈페이지(Y)
 
         그래서 차단번호 · 같은 날 같은 번호 · 홈페이지 30일 재신청 거르기 ·
         텔레그램 알림 · 「접수기록」 기록이 **다른 경로와 똑같이** 적용됩니다.
@@ -1094,7 +1094,7 @@
      기존 접수기의 배포 주소입니다. (대행사 랜딩이 쓰는 것과 같은 주소)
      Apps Script → 배포 → 배포 관리 에서 확인할 수 있습니다. */
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbyIxjvE_cX010lJAX2uJdLfVu4iAVDvp8eDQ0EMC6OqLPsbpc--VKa-jdLKBjm4wTQ7/exec';
-  var ROUTE    = 'homepage';   /* 접수기 ROUTES 에 추가해야 하는 값 → 유입경로 "홈페이지" */
+  var ROUTE    = 'homepage';   /* 접수기 ROUTES 에 추가해야 하는 값 → 유입경로 "홈페이지(Y)" */
   /* ───────────────────────────────────────────────────────── */
 
   var form = document.getElementById('vbf');
