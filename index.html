@@ -132,6 +132,22 @@
     }, 16);
   }
   var HASH = { '#apply': 1, '#selfcheck': 1 };
+  /* 다른 페이지에서 신청서로 바로 들어온 경우, 글꼴이 다 뜬 뒤 위치를 한 번 더 맞춥니다 */
+  if (HASH[location.hash]) {
+    var moved = false;
+    ['wheel', 'touchmove', 'keydown'].forEach(function (n) {
+      window.addEventListener(n, function () { moved = true; }, { passive: true, once: true });
+    });
+    var again = function () {
+      var t = target(location.hash);
+      if (moved || !t) return;
+      window.scrollTo({ top: Math.max(0, t.getBoundingClientRect().top + window.pageYOffset - 80), behavior: 'instant' });
+    };
+    window.addEventListener('load', function () {
+      var go = function () { [100, 500, 1000, 1600].forEach(function (ms) { setTimeout(again, ms); }); };
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    });
+  }
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('a[href]');
     if (!a) return;
