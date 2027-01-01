@@ -2780,18 +2780,15 @@ var box = document.getElementById('chk');
 var pop = document.getElementById('pop');
     if (!pop) return;
     var KEY = 'vb_notice_until';
-    var SEEN = 'vb_notice_seen';   // 이번 방문에서 이미 보여 줬는지(창을 닫으면 초기화)
     var last = null;
 
     function hidden() {
       try {
-        if (sessionStorage.getItem(SEEN)) return true;          // 이번 방문에서 이미 봄
         var v = localStorage.getItem(KEY);
         return v && Date.now() < parseInt(v, 10);
       } catch (e) { return false; }
     }
     function open() {
-      try { sessionStorage.setItem(SEEN, '1'); } catch (e) {}
       last = document.activeElement;
       pop.classList.add('open');
       document.body.style.overflow = 'hidden';
