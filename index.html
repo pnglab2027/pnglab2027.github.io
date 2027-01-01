@@ -2780,15 +2780,18 @@ var box = document.getElementById('chk');
 var pop = document.getElementById('pop');
     if (!pop) return;
     var KEY = 'vb_notice_until';
+    var SEEN = 'vb_notice_seen';   // 이번 방문에서 이미 보여 줬는지(창을 닫으면 초기화)
     var last = null;
 
     function hidden() {
       try {
+        if (sessionStorage.getItem(SEEN)) return true;          // 이번 방문에서 이미 봄
         var v = localStorage.getItem(KEY);
         return v && Date.now() < parseInt(v, 10);
       } catch (e) { return false; }
     }
     function open() {
+      try { sessionStorage.setItem(SEEN, '1'); } catch (e) {}
       last = document.activeElement;
       pop.classList.add('open');
       document.body.style.overflow = 'hidden';
@@ -2814,11 +2817,14 @@ var pop = document.getElementById('pop');
     document.getElementById('popClose').addEventListener('click', close);
     document.getElementById('popDay').addEventListener('click', hideToday);
     pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+    var go = pop.querySelector('a[href="#apply"]');             // 팝업 안 '상담 신청하기'
+    if (go) go.addEventListener('click', close);
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && pop.classList.contains('open')) close();
     });
 
-    if (!hidden()) setTimeout(open, 700);
+    // 다른 페이지의 버튼으로 홈의 특정 위치(#apply 등)에 들어온 경우에는 띄우지 않습니다
+    if (!hidden() && !location.hash) setTimeout(open, 700);
   })();
 
   // ---------- 동의 체크박스 (전체 동의 연동) ----------
